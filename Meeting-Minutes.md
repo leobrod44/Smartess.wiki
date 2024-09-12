@@ -1,8 +1,7 @@
-### Meeting Minutes 
+### September 11 2024
 
 ***
 
-September 11 2024
 
 Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
 
