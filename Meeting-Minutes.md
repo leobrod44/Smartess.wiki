@@ -1,17 +1,29 @@
-### Meeting Minutes Template
+### Meeting Minutes 
 
-All meeting minutes should have the following format
+***
 
-< Date >
+September 11 2024
 
-Attendance: <people’s names>
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
 
-Absent: <people’s names>
+Absent: None
 
-Note taker: <rotate person>
+Note taker: Layana
 
-Notes: <bullet points>
+Notes: 
+* Project overview document review
+* Add search terms and links for competitors
+* Go over checklist for documents to send to Prof. Rigby and have them signed by stakeholders
+* New requirements document by stakeholder
+* Set up meeting with stakeholders biweekly Mondays
+* First iteration deadline and backlog discussion
 
-Action items: <bullet points on what you will do, ideally linked to issues>
+Action items: 
+* Finalize Project Overview document - competitors section
+* Talk to stakeholders to sign the documents
+* Plan time and place for Monday in person meeting
+
+
+***
 
 
