@@ -63,7 +63,7 @@ Meeting notes
 
 
 # FRONTEND
-**Figma link : **
+**Figma link :**
 
 Complete a figma mockups before coding. The following are done:
 * Landing page
