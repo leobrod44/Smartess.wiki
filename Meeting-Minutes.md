@@ -25,7 +25,7 @@ Action items:
 
 Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
 
-Absent:  abdullah amir
+Absent:  Abdullah Amir
 
 Note taker: Renaud
 
@@ -42,3 +42,56 @@ Action items:
 * Meet the stakeholders wednesday at 5:30pm for our initial meeting
 
 ***
+
+## September 18 2024
+### Initial stakeholder meeting
+
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer 
+Note taker: Lauren 
+Absences: Abdullah Amir
+
+Meeting notes
+* Stakeholder expectations: we are in charge of the design of the project, we have autonomy and they will approve of user stories
+* The purpose is to build a web app for organizers and owners of buildings so they can gain info on the units
+
+
+**First milestone:** 
+> * Frontend: setting up structure, theme, and everything needed 
+> * Backend: Redoing what they have but better, first priority is replicating whats there, testing it, and deploying it. Testing is very important- security is important since we are working with peoples homes
+> * First milestone: all setup, core functionalities, auth, servers in each home need two password for the different accounts on them, they need to be stored securely but retrievable (AWS secret manager, azure vaults)
+
+
+
+# FRONTEND
+**Figma link : **
+
+Complete a figma mockups before coding. The following are done:
+* Landing page
+* Sign in page
+* Owner page- ticket part is done by him already
+
+The following need to be done (David will send us a completed list)
+* Alerts
+* Discussion board
+* Dashboard
+
+
+**Tech stack**
+* NextJS
+* javascript/typescript, typescript is preferable
+* React
+* tailwind
+
+**_By Iteration 1, we must have this done:_**
+* Landing page
+* Some simple navigation like sign in navigating to to dashboard
+* Working on Figma mockups
+* Set up the skeleton of the project for the files. Define all sections
+* Launch app (nextJS) statically then move from there
+* Get to know the libraries that can help with sign in process and stuff (Sending codes to email)
+* No expectations for the design, up to us
+
+
+
+Meetings will be 5:30pm wednesday virtual biweekly with stakeholders. Other details will come as we go along
+
