@@ -47,7 +47,11 @@ Action items:
 ### Initial stakeholder meeting
 
 Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer 
+
+
 Note taker: Lauren 
+
+
 Absences: Abdullah Amir
 
 Meeting notes
