@@ -7,35 +7,34 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
 
 <br />
 
-- **Components**: 
+- **Components**: Use **PascalCase** for React component files.
 
 <br />
 
-- **Pages**: 
+- **Pages**: Use **kebab-case** (all lowercase with dashes) for ```pages``` within the pages directory.
 
 <br />
 
-- **Hooks and Utility Functions**: 
+- **Hooks and Utility Functions**: Use **camelCase** for utility files and custom hooks.
 
 <br />
 
-- **API Routes**: 
-
+- **API Routes**: Use **kebab-case** (all lowercase with dashes) for API routes.
 <br />
 
 ## 2. Component and Function Naming
 
 <br />
 
-- **Components**: 
+- **Components**: Use **PascalCase** for React component functions and filenames.
 
 <br />
 
-- **Hooks**: 
+- **Hooks**: Use **camelCase**, always starting with ```use``` for custom hooks.
 
 <br />
 
-- **Utility Functions**: 
+- **Utility Functions**: Use **camelCase** for general utility functions.
 
 <br />
 
@@ -43,11 +42,11 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
 
 <br />
 
-- **Types**: 
+- **Types**: Use **PascalCase** for defining TypeScript types.
 
 <br />
 
-- **Interfaces**: 
+- **Interfaces**: Use **PascalCase**, optionally prefixing with an ```I``` for interfaces (though not required by convention).
 
 <br />
 
@@ -55,11 +54,11 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
 
 <br />
 
-- **Variables**: 
+- **Variables**: Use **camelCase** for declaring variables.
 
 <br />
 
-- **Constants**: 
+- **Constants**: Use **UPPERCASE** with underscores separating words for constants.
 
 <br />
 
@@ -67,11 +66,11 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
 
 <br />
 
-- **Props**: 
+- **Props**: Use **PascalCase** for prop types in components (with TypeScript's ```type``` or ```interface```).
 
 <br />
 
-- **State Variables**: 
+- **State Variables**: Use **camelCase** for state variables and setters.
 
 <br />
 
@@ -79,12 +78,16 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
 
 <br />
 
+- Use **PascalCase** for the enum name and **UPPERCASE** for values.
+
+<br />
+
 ## 7. File Structure
 
 <br />
 
-- **Pages**: 
+- **Pages**: The ```pages``` directory in Next.js uses a file-based routing system. Use **kebab-case** for page names that map directly to the URL.
 
 <br />
 
-- **API Routes**: 
+- **API Routes**: Follow the same convention, but files are placed under ```/pages/api```.
