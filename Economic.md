@@ -8,7 +8,7 @@ Unlike current smart systems that focus solely on single homes/units, Smartess' 
 ### **Variety of Packages**
 Smartess offers a variety of packages that tailor to their clients needs such as: safety packages, energy-saving packages, or  classic smart-home packages. The packages and features that Smartess offers can help homeowners save on their utility bills, providing them with financial gain as well. Smartess is able to deliver the right smart-home system based on their clients preferences for a standard and competitive price of 3000$ per unit.
 
-### **Ongoing Maintenance Fees**
+### **Ongoing Maintenance and Development Fees**
 Beyond the initial sale, Smartess will generate recurring revenue through monthly maintenance fees. These fees are necessary to ensure the smooth operation of the system. Furthermore, they will allow for continued innovation and development of new features at the company. So, while customers will benefit from their smooth and comprehensive system, Smartess can continue to invest in ongoing R&D. 
 
 
