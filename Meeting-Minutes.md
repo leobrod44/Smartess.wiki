@@ -103,8 +103,11 @@ Meetings will be 5:30pm wednesday virtual biweekly with stakeholders. Other deta
 ## September 22 2024
 
 Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
+
 Absent: Antoine cantin
+
 Note taker: Charles Eimer 
+
 Notes:
 
 * Identify different types of user personas 
