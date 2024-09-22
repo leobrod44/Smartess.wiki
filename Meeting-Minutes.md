@@ -98,3 +98,23 @@ The following need to be done (David will send us a completed list)
 
 
 Meetings will be 5:30pm wednesday virtual biweekly with stakeholders. Other details will come as we go along
+
+## September 22 2024
+
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
+
+Absent: Antoine cantin
+
+Note taker: Charles Eimer 
+
+Notes:
+
+* Identify different types of user personas 
+* Identify / write out the user stories based on features / requirements
+* Discussed follow up question for stakeholders based on user stories 
+* Split teams up into frontend backend to discuss user stories
+
+Action items:
+* Finalize user stories, personas and documentation 
+* Talk to stakeholders for follow up questions on features / requirements 
+* Plan time to discuss question with stakeholders
