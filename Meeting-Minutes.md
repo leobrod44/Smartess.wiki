@@ -98,6 +98,7 @@ The following need to be done (David will send us a completed list)
 
 
 Meetings will be 5:30pm wednesday virtual biweekly with stakeholders. Other details will come as we go along
+***
 
 ## September 22 2024
 
@@ -118,3 +119,6 @@ Action items:
 * Finalize user stories, personas and documentation 
 * Talk to stakeholders for follow up questions on features / requirements 
 * Plan time to discuss question with stakeholders
+
+***
+
