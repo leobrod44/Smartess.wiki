@@ -101,9 +101,9 @@ Meetings will be 5:30pm wednesday virtual biweekly with stakeholders. Other deta
 
 ## September 22 2024
 
-Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer, antoine cantin
 
-Absent: Antoine cantin
+Absent: none
 
 Note taker: Charles Eimer 
 
@@ -112,7 +112,7 @@ Notes:
 * Identify different types of user personas 
 * Identify / write out the user stories based on features / requirements
 * Discussed follow up question for stakeholders based on user stories 
-* Split teams up into frontend backend to discuss user stories
+* Split teams up into frontend backend to discuss user stories in more detail
 
 Action items:
 * Finalize user stories, personas and documentation 
