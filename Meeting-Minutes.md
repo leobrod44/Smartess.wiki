@@ -67,7 +67,7 @@ Meeting notes
 
 
 ###  FRONTEND
-**Figma link :**
+**Figma link :** [Click here](https://www.figma.com/design/54z2LcOD4mrlQmhcbCurT5/Smartess_Web_App_1.0?node-id=0-1&node-type=canvas&t=EfAVurMtOx8Js2NA-0)
 
 Complete a figma mockups before coding. The following are done:
 * Landing page
