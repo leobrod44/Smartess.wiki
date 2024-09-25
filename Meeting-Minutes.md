@@ -132,10 +132,10 @@ Absent: none
 Note taker: Charles Eimer
 
 Notes:
-* Discussed requirements for user stories with stakeholders
+* Clarified requirements for user stories with stakeholders
 
 Action items:
-* Finalize user stories and assign to issues on git, 
+* Finalize user stories and assign to issues on git 
 * Create personas
 * Finalize wiki documentation 
 
