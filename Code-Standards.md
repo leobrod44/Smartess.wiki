@@ -11,10 +11,17 @@ Ideally, most members would use the same or equivalent of these (especially amon
 # 2. Formatter(s)
 
 
-# 3. Git Hooks to enforce style/standards
+# 3. **Git Hooks** to enforce style/standards
 
+# 4. Static Analysis tools
 
-# 4. Integrated AI Dev tools (Optional, but helps productivity)
+## 4.5. Code (Security) Scanners
+
+# 5. Containers, Version Control, Dependency: General process (SOON)
+
+# 6. Code Refactoring & Review: General process (SOON)
+
+# 7. Integrated AI Dev tools (Optional, but helps productivity)
    - Cursor: Fork of VScode
    - AI code assistant e.g. Copilot
    - Various LLMs e.g. Claude, ChatGPT, LLama3/Llama mini local..
