@@ -139,3 +139,40 @@ Action items:
 * Create personas
 * Finalize wiki documentation 
 
+***
+
+## September 25 2024
+
+Attendance: Lauren Rigante, Layana Tounsi, Abdullah Amir, Charles Eimer, Matthew Flaherty, Tuan Anh Pham
+
+Absent: Antoine Cantin, Ryan Li, Renaud Senecal, Leo Brodeur
+
+Note taker: Tuan Anh Pham
+
+Notes: 
+* Need the deployment and testing plan
+* Need to clarify the 4 user types with the stakeholders, there are contradicting infos with the requirements
+* Some user stories can't be completed due to that confusion
+* Will make user persona templates with our initial assumptions and then show them to the stakeholders for adjustments
+
+Action items: 
+* Assign doable user stories among us to be written following a certain structure
+  * US1 (Lauren)
+  * US2 (Layana)
+  * US3 (Charles)
+  * US4 (Tuan)
+  * US5 (Ryan)
+  * US6 (Abdullah)
+  * US7 (Renaud)
+  * US13 (Matt)
+  * US14 (Antoine)
+  * US15 (Renaud)
+* Some of us will make the personas templates (Lauren, Layana, Charles, Renaud)
+* Some sections of the wiki pages aren't done so we need to finish them
+  * Deployments Plan and Infrastructure
+  * Infrastructure and Tools
+  * Legal and Ethical Issues
+  * Overall Architecture and Class Diagrams
+  * Personas
+  * Risks
+  * Testing Plan and Continuous Integration
