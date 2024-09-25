@@ -122,3 +122,19 @@ Action items:
 
 ***
 
+
+September 24 2024
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer, antoine cantin
+
+Absent: none
+
+Note taker: Charles Eimer
+
+Notes:
+* Discussed requirements for user stories with stakeholders
+
+Action items:
+* Finalize user stories and assign to issues on git, 
+* Create personas
+* Finalize wiki documentation 
+
