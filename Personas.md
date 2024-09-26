@@ -53,12 +53,23 @@ Within the **organization users**, there are **multiple sub-permission categorie
 * Bob is wants to rent his condo because he leaves to Florida for the winter and lists his condo on Airbnb. 
 * John rents Bob's condo in which Bob uses the mobile application to assign John to basic user permissions. 
 * John can now interact with the smart hubs through the use of the smartess mobile application. 
-* John can use the mobile app to to change the lights, but does not have admin privileges to add delete new basic users. 
+* John can use the mobile app to to change the lights, but does not have admin privileges to add delete new basic users (guests). 
 * Mary comes to visit John, Bob adds Mary to the list of basic users through the mobile application (Bob has admin privileges on the mobile app)
 * Bob would like to see the status of the smart home devices and if there are any services requests while John is staying in his condo. 
 * Bob logs into the web application an manages service request. 
 * Bob closes a service request since it has been fixed. 
 * John ends it stay in Bob's condo, and Bob removes his smartess privileges through the mobile application. 
+
+
+**Renter user**
+* Organization A has smartess services installed within their rental condo units.
+* Larry wants to rent an appartment throught organization A. 
+* A smartess employee provides Larry with basic user permissions. 
+* Larry can use the mobile app to to change the lights, but does not have admin privileges to add delete new basic users (guests). 
+* Larry's lease ends,the smartess employee removes Larry's smartess privileges through the mobile application. 
+
+
+
 
 
 **Organization user**
