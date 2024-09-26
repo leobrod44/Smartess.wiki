@@ -1,8 +1,8 @@
 The Smartess smart-home ecosystem contains 3 crucial devices that will be referenced frequently in this document: 
-* **The hub**: this is the physical smart home device that is installed in units
-* **The mobile app**: this is an app that allows users to control their smart home system (turn lights off/on, change heating). 
+**The hub**: this is the physical smart home device that is installed in units
+**The mobile app**: this is an app that allows users to control their smart home system (turn lights off/on, change heating). 
 This mobile app is the middleman between the hub and the user (most often the person living in the unit)
-* **The web app**: This is what our team is in the process of developing. This website is meant to be used by the owners of units or management organizations to view an aggregation of important information about their units, as well as manage issues and announcements. 
+**The web app**: This is what our team is in the process of developing. This website is meant to be used by the owners of units or management organizations to view an aggregation of important information about their units, as well as manage issues and announcements. 
 
 
 There are 3 types of users that are involved with the entire Smartess ecosystem- 
@@ -15,7 +15,7 @@ There are 3 types of users that are involved with the entire Smartess ecosystem-
 # 1) Owner User
 Within the Hub user category, there are multiple sub- permission categories. These include:
 
-***Owner**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner - 
+**Owner user**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner - 
 
 **Should a unit not be owned,** but a hub exists in it, then an employee user would be considered the owner, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
 
@@ -25,7 +25,9 @@ A use case for the example above would the owner of a condo that lives in the co
 
 **Owners can set permission for users (basic users)** which have access to the basic functionality of the mobile app 
 
-* **Hub Basic**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.  **As of now, this user will NOT have access to the web app**
+A use case for the example above would the owner of a condo that does not live in the owned condo and is renting it to a basic user.  
+
+***Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.  **As of now, this user will NOT have access to the web app**
 
 
 # 2) Organization users 
