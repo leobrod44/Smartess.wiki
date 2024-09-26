@@ -61,12 +61,12 @@ Within the **organization users**, there are **multiple sub-permission categorie
 * John ends it stay in Bob's condo, and Bob removes his smartess privileges through the mobile application. 
 
 
-** Organization user **
+**Organization user**
 
 
 
-** Employee user **
+**Employee user**
 
 
-## persona4
+##persona4
 
