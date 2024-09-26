@@ -81,8 +81,6 @@ Within the **organization users**, there are **multiple sub-permission categorie
 * Organization A assigns Suzy to the Condo A project. 
 * Suzy logs into the smartess web application.
 * Suzy would like to view see the status of all hubs in project A. 
-* Suzy wants to check the status of a smart hub in unit 101.  
-* She removes the service request associated to unit 101 and logs out.  
 
 **Organization user with admin permissions**
 
