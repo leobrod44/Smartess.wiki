@@ -77,6 +77,13 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 **Organization user (Master)**
 
+* Organization A that has smartess services installed throughout their condo property that houses 10 condos. 
+* Suzy manages organization A and would like to view an aggregate of each condo with it's associated device.
+* She logs into the smartess web application.
+* She then can view all of the units that have smartess smart home devices installed and manage each individual unit.
+* She wants to check the status of a smart hub in unit 101. 
+* She removes the service request associated to unit 101 and logs out.  
+
 **Organization user with admin permissions**
 
 **Organization user with basic permissions**
