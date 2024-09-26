@@ -79,8 +79,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 * Organization A that has smartess services installed throughout two condo properties, Condo A and Condo B that houses 10 condos units equally. 
 * Organization A assigns Suzy to the Condo A project. 
-* Suzy logs into the smartess web application.
-* Suzy would like to view see the status of all hubs in project A. 
+
 
 **Organization user with admin permissions**
 
