@@ -1,6 +1,7 @@
 The Smartess smart-home ecosystem contains 3 crucial devices that will be referenced frequently in this document: 
-* The hub: this is the physical smart home device that is installed in units
-* The mobile app: this is an app that allows users to control their smart home system (turn lights off/on, change heating). This mobile app is the middleman between the hub and the user (most often the person living in the unit)
+* **The hub**: this is the physical smart home device that is installed in units
+* **The mobile app**: this is an app that allows users to control their smart home system (turn lights off/on, change heating). 
+This mobile app is the middleman between the hub and the user (most often the person living in the unit)
 * **The web app**: This is what our team is in the process of developing. This website is meant to be used by the owners of units or management organizations to view an aggregation of important information about their units, as well as manage issues and announcements. 
 
 
@@ -25,13 +26,13 @@ The most likely use case for this role is the owner of a condo that is renting t
 
 
 # 2) Organization users 
-Within the organization users, there are multiple sub-permission categories. These include: 
+Within the **organization users**, there are **multiple sub-permission categories**. These include: 
 
-* Owner/master: The owner or master user in an organization (could be CTO or building manager, but there is only 1). This person should be able to see all buildings with our system, and the status of all hubs in these buildings. They will have an access based on the projects in their organizations
+* **Owner/master**: The owner or master user in an organization (could be CTO or building manager, but there is only 1). This person should be able to see all buildings with our system, and the status of all hubs in these buildings. They will have an access based on the projects in their organizations
 
-* Admin organization: An admin, can create and delete basic users, as well as give them admin privileges. This person should see all buildings within the system, and the status of the buildings. They will have an access based on the projects in their organizations that have ben assigned to them by the master.
+* **Admin organization**: An admin, can create and delete basic users, as well as give them admin privileges. This person should see all buildings within the system, and the status of the buildings. They will have an access based on the projects in their organizations that have ben assigned to them by the master.
 
-* basic organization: Basic user can also view the buildings within the system- based on the projects assigned to them. They do not have any creating or deleting privileges.
+* **Basic organization**: Basic user can also view the buildings within the system- based on the projects assigned to them. They do not have any creating or deleting privileges.
 
 
 
