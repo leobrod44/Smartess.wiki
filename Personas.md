@@ -15,17 +15,15 @@ There are 3 types of users that are involved with the entire Smartess ecosystem-
 # 1) Owner User
 Within the Hub user category, there are multiple sub- permission categories. These include:
 
-**Owner user**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner - 
-
-**Should a unit not be owned,** but a hub exists in it, **then an employee user would be considered the owner**, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
+**Owner user**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner **Should a unit not be owned,** but a hub exists in it, **then an employee user would be considered the owner**, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
 
 **Owners can be admins for hubs (through the mobile application)** in which they can manage access to the mobile app for others (i.e give others control over their smart home system), and manage who is connected to their smarthome system. 
 
-A use case for the example above would the owner of a condo that lives in the condo which has a smartess system. 
+**A use case for the example above would the owner of a condo that lives in the condo which has a smartess system. **
 
 **Owners can set permission for users (basic users)** which have access to the basic functionality of the mobile app 
 
-A use case for the example above would the owner of a condo that does not live in the owned condo and is renting it to a basic user.  
+**A use case for the example above would the owner of a condo that does not live in the owned condo and is renting it to a basic user.  **
 
 **Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.  **As of now, this user will NOT have access to the web app**
 
