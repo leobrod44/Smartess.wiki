@@ -19,7 +19,7 @@ Within the Hub user category, there are multiple sub- permission categories. The
 
 **Should a unit not be owned,** but a hub exists in it, then an employee user would be considered the owner, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
 
-**Owners can be admins for hubs (through the mobile application) ** in which they can manage access to the mobile app for others (i.e give others control over their smart home system), and see who is connected to their smarthome. 
+**Owners can be admins for hubs (through the mobile application)** in which they can manage access to the mobile app for others (i.e give others control over their smart home system), and manage who is connected to their smarthome system. 
 
 A use case for the example above would the owner of a condo that lives in the condo which has a smartess system. 
 
