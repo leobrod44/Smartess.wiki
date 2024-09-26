@@ -45,7 +45,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 # 3) Employee users:
 * These are Smartess employees. They should be able to do pretty much anything that is possible to do in the backend. Eventually, there will be discussion about creating a general view of all of the Smartess networks of hubs.
 
-# Personas
+# Owner user Persona
 
 **Owner user Bob**
 
@@ -71,13 +71,15 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 
+# Organization user Persona
 
-**Organization user**
+**Organization user (Master)**
 
+**Organization user with admin permissions**
 
+**Organization user with basic permissions**
 
 **Employee user**
 
 
-##persona4
 
