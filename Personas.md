@@ -27,7 +27,7 @@ A use case for the example above would the owner of a condo that lives in the co
 
 A use case for the example above would the owner of a condo that does not live in the owned condo and is renting it to a basic user.  
 
-***Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.  **As of now, this user will NOT have access to the web app**
+**Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.  **As of now, this user will NOT have access to the web app**
 
 
 # 2) Organization users 
