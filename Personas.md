@@ -47,7 +47,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 # Personas
 
-** Owner user Bob **
+**Owner user Bob**
 
 * Bob is an owner user which is part of oganization A that has smartess services installed in his condo unit. 
 * Bob is wants to rent his condo because he leaves to Florida for the winter and lists his condo on Airbnb. 
