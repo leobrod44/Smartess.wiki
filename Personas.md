@@ -39,5 +39,10 @@ Within the organization users, there are multiple sub-permission categories. The
 # 3) Employee users:
 * These are Smartess employees. They should be able to do pretty much anything that is possible to do in the backend. Eventually, there will be discussion about creating a general view of all of the Smartess networks of hubs.
 
+# Personas
 
+## person1
+## persona2
+## persona3
+## persona4
 
