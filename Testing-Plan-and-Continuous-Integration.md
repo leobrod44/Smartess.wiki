@@ -1,1 +1,30 @@
-.
+# Testing Plan
+
+<br/>
+
+# Continuous Integration
+The **Continuous Integration (CI)** process automates the testing and validation of code changes as soon as they are pushed to the repository. This makes sure that new code integrates well with the existing codebase, allowing developers to catch bugs and issues early in the development cycle. In this project, we use GitHub Actions to automate the CI process.
+
+<br/>
+
+## Tools Used in the CI Pipeline
+
+- **GitHub Actions**: A GitHub feature that automates the CI process by running tests, linting, and performing other checks whenever code is pushed or a pull request is created. It verifies all new changes are tested early, catching problems before they impact the main codebase.
+- **Jest**: A testing tool that automatically runs unit and integration tests to check if the code works as expected. It helps find and fix bugs early in the development process, ensuring that new code doesn’t break existing features.
+- **ESLint**: A code quality tool that checks for syntax errors and enforces consistent coding standards. This prevents minor errors and ensures the code remains clean, readable, and easy to maintain.
+- **Docker**: A open source container service provider that packages the application and its dependencies into isolated containers, ensuring it behaves consistently across all environments whether in development, testing, or production. Docker eliminates issues related to environment differences and makes deployment simpler.
+
+<br/>
+
+## CI Pipeline Process
+
+### 1. Developer Submits Code Changes
+- The developer works on a new feature or fixes a bug in a separate branch to avoid affecting the main codebase.
+- Once the work is ready, they push the code to GitHub and open a pull request for review.
+### 2. GitHub Actions Automatically Triggered
+- Automated Testing: GitHub Actions runs the Jest test suite, which includes unit tests (testing individual components) and integration tests (testing how different parts work together) to ensure the new code functions properly.
+- Code Linting: The code is checked with ESLint for style or syntax errors, enforcing best practices and keeping the codebase consistent. Developers must resolve any flagged issues before the pull request can be merged.
+- Code Coverage Check: GitHub Actions verifies that tests cover at least a certain % threshold of the code. If the coverage falls below this threshold, the pipeline fails, and the developer is prompted to add additional tests.
+### 3. Building with Docker
+- Once the tests and linting checks pass, the application is built into a Docker image. This image contains the application and all its dependencies, ensuring it can run in a consistent environment, regardless of where it is deployed (development, testing, or production).
+- The Docker image is tagged with a version number or commit ID, making it easy to track changes and ensure consistency when deploying or rolling back to previous versions.
