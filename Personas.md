@@ -48,13 +48,11 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 ***
-# Owner user Persona
-
-<img width="973" alt="Screenshot 2024-09-27 at 12 39 30 PM" src="https://github.com/user-attachments/assets/60f11c2f-83ca-45d3-976e-7c864ab85044">
-
-
+# Owner user 
 
 **not finished yet - gonna make pretty**
+
+<img width="973" alt="Screenshot 2024-09-27 at 12 39 30 PM" src="https://github.com/user-attachments/assets/60f11c2f-83ca-45d3-976e-7c864ab85044">
 
 
 **Renter user**
