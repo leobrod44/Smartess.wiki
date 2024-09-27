@@ -18,6 +18,6 @@ Smartess or the device manufacturer.
 - Smartess is a platform for everyone, whether they are tenants, property owners or employees, the company's platform does not exclude or discriminate against any groups.
 
 ## IP opt-out, License and NDA Compliance Links:
-- IP opt-out: https://github.com/leobrod44/Smartess/blob/main/admin/VPRGS-9-Annex-A_-_signe.pdf
+- IP opt-out: https://github.com/leobrod44/Smartess/blob/main/admin/VPRGS-9-Annex-A_-_signed.pdf
 - License: https://github.com/leobrod44/Smartess/blob/main/LICENSE
 - NDA: [NDA.pdf](https://github.com/user-attachments/files/17170312/NDA.pdf)
