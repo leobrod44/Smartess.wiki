@@ -48,22 +48,27 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 ***
-# Hub User Personas
-## Hub Owner 
+# Hub Owner Persona
+
 ![(Inglés)](https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8)
 
 
+**Renter user**
 
-# Organization User Personas
 
-## Organization Master  
+# Organization user Persona
+
+**Organization user (Master)**
+ 
 ![(Inglés)](https://github.com/user-attachments/assets/908ae710-db87-4d5a-a2ba-b3a513e3c148)
 
-## Organization Admin
-![(Inglés) (1)](https://github.com/user-attachments/assets/64326823-0054-44ac-92b4-e6fd57e47ff9)
 
 
-## Organization Basic
+**Organization user with admin permissions**
+
+![(Inglés) (2)](https://github.com/user-attachments/assets/fcfcc1fd-b436-4bf1-8d45-c85ab85d67f8)
+
+**Organization user with basic permissions**
 
 # Smartess internal user Persona
 
