@@ -20,7 +20,7 @@ Within the Hub user category, there are multiple sub- permission categories. The
 
 * **Owner user**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner **Should a unit not be owned,** but a hub exists in it, **then an employee user would be considered the owner**, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
 
- **Owners can be admins for hubs (through the mobile application)** in which they can manage access to the mobile app for others (i.e give others control over their smart home system), and manage who is connected to their smarthome system. 
+* **Hub Admin**: This role represent the admin of a hub system, meaning it is a mobile app user. This individual has elevated permissions in which it can manage access to the mobile app for others (i.e give others control over their smart home system), and see who is connected to their smarthome. **As of now, this user will NOT have access to the web app**. However, keep in mind that it should be possible for one user to be both owner and admin of a hub (and this is what it is going to be in most cases)
 
 **A use case for the example above would the owner of a condo that lives in the condo which has a smartess system.**
 
