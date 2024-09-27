@@ -1,5 +1,3 @@
-# Risks  
-
 **Integration challenges upon integrating new system components to the existing infrastructure**
 * In order to mitigate this, testing early and regularly upon the integration of new components will help resolve  and mitigate  system conflicts.
 
