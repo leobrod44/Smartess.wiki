@@ -50,7 +50,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ***
 # Hub Owner Persona
 
-<img width="1000" alt="Screenshot 2024-09-27 at 12 57 02 PM" src="https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8">
+(https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8")
 
 
 **Renter user**
