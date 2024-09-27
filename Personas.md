@@ -50,21 +50,11 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ***
 # Owner user Persona
 
+<img width="973" alt="Screenshot 2024-09-27 at 12 39 30 PM" src="https://github.com/user-attachments/assets/60f11c2f-83ca-45d3-976e-7c864ab85044">
+
+
 
 **not finished yet - gonna make pretty**
-
-**Owner user Bob**
-
-* Bob is an owner user which is part of organization A that has smartess services installed in his condo unit. 
-* Bob is wants to rent his condo because he leaves to Florida for the winter and lists his condo on Airbnb. 
-* John rents Bob's condo in which Bob uses the mobile application to assign John to basic user permissions. 
-* John can now interact with the smart hubs through the use of the smartess mobile application. 
-* John can use the mobile app to to change the lights, but does not have admin privileges to add delete new basic users (guests). 
-* Mary comes to visit John, Bob adds Mary to the list of basic users through the mobile application (Bob has admin privileges on the mobile app)
-* Bob would like to see the status of the smart home devices and if there are any services requests while John is staying in his condo. 
-* Bob logs into the web application an manages service request. 
-* Bob closes a service request since it has been fixed. 
-* John ends it stay in Bob's condo, and Bob removes his smartess privileges through the mobile application. 
 
 
 **Renter user**
