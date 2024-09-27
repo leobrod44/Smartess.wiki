@@ -7,8 +7,9 @@
 **User Data privacy and security when handling sensitive user data.**
 * In order to mitigate this we will implement security and security mechanism to secure user data safety while maintaining stringent user authentication within the Smartess web application. 
 
+**Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
+* In order to mitigate this, we aim to regularly engage with stakeholders in requirements gathering,  validation, sprint planning and refinements.
+* The initial scope for each feature will be smaller and increase as knowledge is gained on requirements and features delivery.
 
-
-Describe in bullet points or max one paragraph the most significant risk to the project. 
 
 Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence)
