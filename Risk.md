@@ -6,6 +6,10 @@
 **Technical debt accumulation and scope creep through rushed development and poor code quality resulting in costly future changes.**
 * In order to mitigate this we aim to  adopt best practices in code quality by use of code reviews, unit tests, continuous integration and documentation.
 
+**User Data privacy and security when handling sensitive user data.**
+* In order to mitigate this we will implement security and security mechanism to secure user data safety while maintaining stringent user authentication within the Smartess web application. 
+
+
 
 Describe in bullet points or max one paragraph the most significant risk to the project. 
 
