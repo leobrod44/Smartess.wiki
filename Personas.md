@@ -65,6 +65,8 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 **Organization user with admin permissions**
+![(Inglés) (1)](https://github.com/user-attachments/assets/64326823-0054-44ac-92b4-e6fd57e47ff9)
+
 
 **Organization user with basic permissions**
 
