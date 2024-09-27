@@ -1,5 +1,10 @@
 # Testing Plan
 
+## Frontend Testing
+The testing for frontend will be done using Jest Unit tests.
+Our plan is to aim for 80% coverage, and to test as we code. Each user story will need to be tested before it can be considered complete. 
+
+
 <br/>
 
 # Continuous Integration
