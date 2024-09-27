@@ -65,12 +65,15 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 
-# Organization user Persona
+# Organization user PersonaS
 
 **Organization user (Master)**
 
 * Organization A that has smartess services installed throughout two condo properties, Condo A and Condo B that houses 10 condos units equally. 
-* Organization A assigns Suzy to the Condo A project. 
+* Organization A assigns Ashley to the Condo A project. 
+ 
+![(Inglés)](https://github.com/user-attachments/assets/908ae710-db87-4d5a-a2ba-b3a513e3c148)
+
 
 
 **Organization user with admin permissions**
