@@ -44,6 +44,10 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 
+
+
+
+***
 # Owner user Persona
 
 
@@ -73,7 +77,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 
-***
+
 
 # Organization user Persona
 
