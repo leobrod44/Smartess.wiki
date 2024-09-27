@@ -9,7 +9,7 @@ This mobile app is the middleman between the hub and the user (most often the pe
 
 
 There are 3 types of users that are involved with the entire Smartess ecosystem- 
-1. Hub users : The person managing their the smart home system directly, **through the smartess web app**
+1. Hub users : The person managing their the smart home system directly, **through the Smartess mobile app**
 2. Organization user: The people in a company/organization/group that manage projects in with smartess system are present **through the smartess web app**
 3. Employee user: Smartess company employees **through the smartess web app**
 
