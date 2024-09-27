@@ -50,9 +50,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ***
 # Owner user 
 
-**not finished yet - gonna make pretty**
-
-<img width="973" alt="Screenshot 2024-09-27 at 12 39 30 PM" src="https://github.com/user-attachments/assets/60f11c2f-83ca-45d3-976e-7c864ab85044">
+<img width="1000" alt="Screenshot 2024-09-27 at 12 57 02 PM" src="https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8">
 
 
 **Renter user**
