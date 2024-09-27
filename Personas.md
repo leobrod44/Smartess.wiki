@@ -56,6 +56,8 @@ Within the **organization users**, there are **multiple sub-permission categorie
 **Renter user**
 
 
+***
+
 # Organization user Persona
 
 **Organization user (Master)**
@@ -70,9 +72,11 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 **Organization user with basic permissions**
 
-# Smartess internal user Persona
+***
 
-**Employee user**
+# Employee User Persona
+
+## Smartess Employee
 
 
 
