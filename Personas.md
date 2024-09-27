@@ -50,8 +50,6 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ***
 # Hub Owner Persona
 
-Meet SmartHome Bob, a retired lawyer from Montreal with a passion for coffee, travel, and technology. Though new to the tech world, Bob’s analytical mind drives his curiosity. He enjoys managing his rental properties remotely with Smartess smart home technology, ensuring comfort and convenience while on his globetrotting adventures.
-
 ![(Inglés)](https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8)
 
 
