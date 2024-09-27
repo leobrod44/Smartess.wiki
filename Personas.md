@@ -1,7 +1,10 @@
 The Smartess smart-home ecosystem contains 3 crucial devices that will be referenced frequently in this document: 
+
 **The hub**: this is the physical smart home device that is installed in units
+
 **The mobile app**: this is an app that allows users to control their smart home system (turn lights off/on, change heating). 
 This mobile app is the middleman between the hub and the user (most often the person living in the unit)
+
 **The web app**: This is what our team is in the process of developing. This website is meant to be used by the owners of units or management organizations to view an aggregation of important information about their units, as well as manage issues and announcements. 
 
 
