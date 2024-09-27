@@ -62,17 +62,17 @@ Meet SmartHome Bob, a retired lawyer from Montreal with a passion for coffee, tr
 
 # Organization user Persona
 
-**Organization user (Master)**
+## **Organization Master**
  
 ![(Inglés)](https://github.com/user-attachments/assets/908ae710-db87-4d5a-a2ba-b3a513e3c148)
 
 
 
-**Organization user with admin permissions**
+## **Organization admin**
 
 ![(Inglés) (2)](https://github.com/user-attachments/assets/fcfcc1fd-b436-4bf1-8d45-c85ab85d67f8)
 
-**Organization user with basic permissions**
+## **Organization basic**
 
 ***
 
