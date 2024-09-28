@@ -45,8 +45,6 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 
-
-
 ***
 # Hub Owner Persona
 
@@ -63,7 +61,6 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ## **Organization Master**
  
 ![(Inglés)](https://github.com/user-attachments/assets/908ae710-db87-4d5a-a2ba-b3a513e3c148)
-
 
 
 ## **Organization admin**
