@@ -143,9 +143,9 @@ Action items:
 
 ## September 25 2024
 
-Attendance: Lauren Rigante, Layana Tounsi, Abdullah Amir, Charles Eimer, Matthew Flaherty, Tuan Anh Pham
+Attendance: Lauren Rigante, Layana Tounsi, Abdullah Amir, Charles Eimer,Tuan Anh Pham
 
-Absent: Antoine Cantin, Ryan Li, Renaud Senecal, Leo Brodeur
+Absent: Antoine Cantin, Ryan Li, Renaud Senecal, Leo Brodeur,  Matthew Flaherty, 
 
 Note taker: Tuan Anh Pham
 
