@@ -163,7 +163,7 @@ Action items:
   * US4 (Tuan)
   * US5 (Ryan)
   * US6 (Abdullah)
-  * US7 (Renaud)
+  * US7 (Leo)
   * US13 (Matt)
   * US14 (Antoine)
   * US15 (Renaud)
