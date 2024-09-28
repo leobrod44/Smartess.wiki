@@ -10,6 +10,6 @@ For each library, framework, database, tool, etc
 * [Typescript](https://www.typescriptlang.org/)
 
 
-
+* [ESLint](https://eslint.org/)
 
 ## Backend
