@@ -4,6 +4,7 @@ For each library, framework, database, tool, etc
 * React
 * NextJS
 * Tailwind
+* typescript
 
 
 
