@@ -1,9 +1,7 @@
 # Testing Plan
 
 ## Frontend Testing
-The testing for frontend will be done using Jest Unit tests.
-Our plan is to aim for 80% coverage, and to test as we code. Each user story will need to be tested before it can be considered complete. 
-
+Developers are in charge of testing their own changes to the codebase. The reasoning is that person who writes the React components has the most knowledge of their code, making them best suited to test it. Furthermore, writing tests promotes the development of clear, maintainable, and low-complexity code. The testing for frontend will be done using Jest unit tests. Our plan is to aim for 80% coverage, and to test as we code. Each user story will need to be tested before it can be considered complete. 
 
 <br/>
 
