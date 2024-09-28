@@ -68,6 +68,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 ![(Inglés) (2)](https://github.com/user-attachments/assets/fcfcc1fd-b436-4bf1-8d45-c85ab85d67f8)
 
 ## **Organization basic**
+![image](https://github.com/user-attachments/assets/20aa26ee-595f-4633-9fad-0c61d322bb60)
 
 ***
 
