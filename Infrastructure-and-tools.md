@@ -90,14 +90,16 @@ There are several reasons why we opted for PostgresSQL over MySQL when it comes 
 > Relevant samples of code and justification of Go design will appear here once project codebase is further developed 
 
 ## Frontend
-###  [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
+We have selected the following libraries and tools based on stakeholder preferences.
 
+###  [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
+Next.js is our chosen React framework for building the frontend. Its built-in server-side rendering (SSR) and static site generation (SSG) provide improved performance and SEO, aligning with our goal of delivering a fast, responsive user interface. Next.js also simplifies routing and API handling, making it a robust choice for our dynamic frontend needs.
 
 ###  [Tailwind](https://tailwindcss.com/)
-
+TailwindCSS offers utility-first CSS to design highly customizable, responsive user interfaces efficiently. Its lightweight, responsive framework allows developers to style elements directly within HTML, speeding up the design process while maintaining a clean, manageable stylesheet, ideal for crafting our project’s modern UI.
 
 ###  [Typescript](https://www.typescriptlang.org/)
-
+TypeScript brings static typing to our project, reducing the likelihood of runtime errors and improving overall code quality. Its integration with JavaScript allows for seamless code refactoring, making it easier to scale and maintain our codebase over time, especially with the increasing complexity of our frontend.
 
 ###  [ESLint](https://eslint.org/)
-
+ESLint ensures our code adheres to best practices by enforcing a consistent code style and detecting potential errors early in the development process. By catching issues like unused variables or deprecated functions, ESLint helps maintain code cleanliness, contributing to better overall project quality.
