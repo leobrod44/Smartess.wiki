@@ -77,6 +77,7 @@ Eventually, there will be discussion about creating a general view of all the Sm
 # Employee User Persona
 
 ## Smartess Employee
+![image](https://github.com/user-attachments/assets/03ddf99a-41c6-4855-9077-c1106eb46467)
 
 
 
