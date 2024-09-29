@@ -13,3 +13,17 @@ For each library, framework, database, tool, etc
 * [ESLint](https://eslint.org/)
 
 ## Backend
+
+### Home Assistant
+With respect to the stakeholder’s requirements and plans for first release(s); \
+<br/>
+Home Assistant (HA) plays a central role in our **home automation** infrastructure. It is a time-proven open-source platform that allows users to control and automate a wide range of smart devices and services within their homes, such as lights, sensors, switches, and thermostats. HA is compatible with various hardware platforms and can be installed on **both local machines and cloud servers**. \
+<br/>
+One of HA's key strengths is its **ability to integrate with third-party services, gateways and devices**, offering a unified interface to manage the entire smart home system. Through its automation features, users can create rules that trigger specific actions—like turning off lights when leaving the house or adjusting the thermostat based on real-time weather data. \
+<br/>
+In our project, we leverage HA’s REST and WebSocket APIs to interface with the data it manages. The **WebSocket API allows us to receive real-time updates** on device state changes and statistics, while the **REST API enables sending commands to control devices or trigger actions** within the system. \
+To make HA more accessible; especially for users who may not be as tech-savvy; and for ease of use, we are **implementing layer(s) of abstraction on top of HA**. This simplifies interactions with the system and makes it easier to use the automation features without needing to dive into HA’s more complex configurations. \
+<br/>
+An **HA daemon will be running on the Hub server components** (Raspberry Pi (RPI) or any Linux-driven centra processing unit, **one per household**) and this is where our layered implementation of Hubs comes in and acts as an interface of HA to the rest of our system. 
+> *For more details about HA, visit the [official Home Assistant website](https://www.home-assistant.io/).*
+
