@@ -40,7 +40,9 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 
 # 3) Employee users:
-* These are Smartess employees. They should be able to do pretty much anything that is possible to do in the backend. Eventually, there will be discussion about creating a general view of all of the Smartess networks of hubs.
+* These are Smartess employees. Employees are responsible for setting up hubs in the units. They are also able to log into the hub and have access to all information, they are the closest the system will have to a superuser. They will have all accesses to read/write operations in the backend. 
+
+Eventually, there will be discussion about creating a general view of all the Smartess networks of hubs exclusive to employees.
 
 
 
