@@ -53,9 +53,6 @@ Eventually, there will be discussion about creating a general view of all the Sm
 ![(Inglés)](https://github.com/user-attachments/assets/4bc533b8-048d-4fde-a81c-ce6cbd0a18c8)
 
 
-**Renter user**
-
-
 ***
 
 # Organization user Persona
