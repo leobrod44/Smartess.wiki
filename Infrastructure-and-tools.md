@@ -1,18 +1,4 @@
-For each library, framework, database, tool, etc
-
-## Frontend
-* [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
-
-
-* [Tailwind](https://tailwindcss.com/)
-
-
-* [Typescript](https://www.typescriptlang.org/)
-
-
-* [ESLint](https://eslint.org/)
-
-## Backend
+## Backend (Devices & Hubs, Message Broker, Microservices)
 
 ### Home Assistant
 With respect to the stakeholder’s requirements and plans for first release(s); \
@@ -31,6 +17,7 @@ An **HA daemon will be running on the Hub server components** (Raspberry Pi (RPI
 Docker containerization plays a crucial role in the home automation project by encapsulating each component, such as individual hub servers and management tools, within lightweight, portable containers. This approach ensures consistent environments across development, testing, and production, allowing for easy deployment and scaling of services that manage the smart and IoT devices like bulbs and thermostats. By isolating dependencies and configurations Docker enhances the reliability and maintainability of the system, simplifies the management of updates, and facilitates inter-container communications while still keeping them encapsulated. Our Dockerfile (and Images they generate) for hubs would contain the Home Assistant software, any device drivers, communication protocols for messages and servers, etc…
 </br>
 Container manager / Main orchestration tool will be Docker Swarm. It ensures home automation Docker containers (hubs) are deployed, monitored, and scaled as needed. Our container manager will eventually integrate DevOps practices such as CI/CD Docker pipelines to automatically build, test and deploy new versions of either hubs or backend services to any households.
+> Docs on Swarm mode: *https://docs.docker.com/engine/swarm/*
 </br>
 
 **Key Points & Role of Docker Swarm**
@@ -42,6 +29,8 @@ Container manager / Main orchestration tool will be Docker Swarm. It ensures hom
 - **Auto deployment from Registry, Rolling updates**: Auto deployment in Docker Swarm enables continuous deployment by automatically updating services when new container images are pushed from a Docker registry, using CI/CD pipelines. Swarm ensures no downtime rolling  updates (of existing hubs) and deployments (of new hubs), maintaining service availability, usability, supportability; and providing new hubs or updates quickly, readily and flexibly accessible to end-users.
 
 ### RabbitMQ
+
+> Official website: *https://www.rabbitmq.com/*
 
 Role: RabbitMQ serves as the message broker in our home automation project, facilitating communication between various backend services, databases/persistence layers, apis, gateways, clients, and hubs; It relies on asynchronous message/event-driven interactions in a naturally distributed architecture of exchanges and ordered priority queues.
 
@@ -68,4 +57,20 @@ Role: RabbitMQ serves as the message broker in our home automation project, faci
 
 - **Channels**: RabbitMQ Channels provide a lightweight virtual connection within a single TCP connection to the RabbitMQ broker, allowing multiple operations (many threads and processes) to occur concurrently without the overhead of establishing multiple actual physical connections **(Similar in design to buffered channels in Golang and how they are designed for goroutine concurrent communication)**. In the context of home automation, a single connection from a hub to RabbitMQ can utilize multiple channels for distinct tasks, such as sending device updates and receiving commands simultaneously, optimizing resource use and efficiency.
 
+### Hubs & Broker related backend: Golang programming language
+> Welcome page, docs, playground, tour for Go: *https://go.dev/doc/*
+
+> Relevant samples of code and justification of Go design will appear here once project codebase is further developed 
+
+## Frontend
+* [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
+
+
+* [Tailwind](https://tailwindcss.com/)
+
+
+* [Typescript](https://www.typescriptlang.org/)
+
+
+* [ESLint](https://eslint.org/)
 
