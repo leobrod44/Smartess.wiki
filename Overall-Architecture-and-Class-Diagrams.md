@@ -37,19 +37,16 @@ PostgreSQL database to store long-term data.
 
 #### 3.1 Presentation Layer
 - **Components**: Hubs, Website, Mobile App (producers)
-- **Function**: This layer consists of the user interface and APIs (RPI) that interact with the system. The producers in this layer generate and send messages to the message broker.
+- **Function**: User interface and RPI that sends messages to the message broker. This layer consists of producers that create messages to send to the message broker.
 
 #### 3.2 Application Layer
 - **Components**: Message Broker
-- **Function**: Manages message routing and delivery, decoupling the senders from the consumers. It controls how messages are managed and routed to their appropriate destinations.
+- **Function**: Manages message routing and delivery, decoupling the senders from the consumers. How messages are managed and routed.
 
 #### 3.3 Microservice Layer
 - **Components**: Persistence, Alert Service, Log Manager, Notification Manager, Chat Messages, Announcements (consumers)
-- **Function**: Processes messages received from the queues and executes the necessary business logic.
+- **Function**: Processes messages received from the queues and executes business logic.
 
 #### 3.4 Infrastructure Layer
 - **Components**: Message Broker infrastructure, Database, Networking
-- **Function**: Provides the underlying support and resources (e.g., networking, data storage, messaging infrastructure) required by other layers to function efficiently.
-
-
-
+- **Function**: Provides support and resources for other layers.
