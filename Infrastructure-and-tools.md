@@ -90,14 +90,14 @@ There are several reasons why we opted for PostgresSQL over MySQL when it comes 
 > Relevant samples of code and justification of Go design will appear here once project codebase is further developed 
 
 ## Frontend
-* [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
+###  [NextJS](https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app)
 
 
-* [Tailwind](https://tailwindcss.com/)
+###  [Tailwind](https://tailwindcss.com/)
 
 
-* [Typescript](https://www.typescriptlang.org/)
+###  [Typescript](https://www.typescriptlang.org/)
 
 
-* [ESLint](https://eslint.org/)
+###  [ESLint](https://eslint.org/)
 
