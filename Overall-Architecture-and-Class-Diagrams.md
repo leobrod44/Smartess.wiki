@@ -10,7 +10,10 @@
 ### 2. Components:
 
 #### 2.1 Senders
-Senders consists of hubs, website, and mobile app.
+Senders consists of:
+1. **Hubs**
+2. **Website**
+3. **Mobile App**
 
 #### 2.2 Message broker 
 Message broker consists of:
@@ -19,7 +22,13 @@ Message broker consists of:
 3. **Queues**: The channels where messages are stored until consumed by a service.
 
 #### 2.3 Consumers
-Consumers consists of persistence, alert manager, log manager, notification manager, chat messages, and announcements.
+Consumers consists of:
+1. **Persistence**
+2. **Alert Manager**
+3. **Log Manager**
+4. **Notification Manager**
+5. **Chat Message Manager**
+5. **Announcements Manager**
 
 #### 2.4 Database
 PostgreSQL database to store long-term data.
