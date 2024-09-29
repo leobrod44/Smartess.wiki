@@ -1,4 +1,4 @@
-As discussed in the tools & infrastructure page, the backend tools consist of Hubs running on Raspberry Pi or any Linus-driven central processing unit, Docker for containerization, RabbitMQ as a message broker, Rest APIs in javascript and PostgreSQL database. As for frontend, it consists of Next JS app which contains all of the necessary libraries.  For more details refer to the Infrastructure and Tools section. In this we will be talking about deployment plans for these infrastructure, as well as release dates and strategy. 
+As discussed in the tools & infrastructure page, the backend tools consist of Hubs running on Raspberry Pi or any Linux-driven central processing unit, Docker for containerization, RabbitMQ as a message broker, Rest APIs in javascript and PostgreSQL database. As for frontend, it consists of Next JS app which contains all of the necessary libraries.  For more details refer to the Infrastructure and Tools section. In this we will be talking about deployment plans for these infrastructure, as well as release dates and strategy. 
 
 
 ### 1. Infrastructure Deployment & Release Strategy:
