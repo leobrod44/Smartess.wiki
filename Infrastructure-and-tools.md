@@ -41,6 +41,14 @@ Container manager / Main orchestration tool will be Docker Swarm. It ensures hom
 - **Centralized Management, internally and externally**: Swarm leverages overlay Docker networks that enables communication between containers running on different nodes in the Swarm cluster (and for them to effectively horizontally scale). This ensures that services distributed across nodes can communicate as if they were on the same network, regardless of physical location.
 - **Auto deployment from Registry, Rolling updates**: Auto deployment in Docker Swarm enables continuous deployment by automatically updating services when new container images are pushed from a Docker registry, using CI/CD pipelines. Swarm ensures no downtime rolling  updates (of existing hubs) and deployments (of new hubs), maintaining service availability, usability, supportability; and providing new hubs or updates quickly, readily and flexibly accessible to end-users.
 
+### RabbitMQ
 
+Role: RabbitMQ serves as the message broker in our home automation project, facilitating communication between various backend services, databases/persistence layers, apis, gateways, clients, and hubs; It relies on asynchronous message/event-driven interactions in a naturally distributed architecture of exchanges and ordered priority queues.
 
+#### Key RabbitMQ Concepts in project scope:
+- **AMQP**: The Advanced Message Queuing Protocol (AMQP) underpins RabbitMQ, providing a standardized messaging protocol (instead of something like HTTP) that ensures reliable, secure, and efficient message transmission between producers and consumers.
+- **Messages**: A bit like AMQP Packets. A message consists of: 1. Payload (actual data) , 2. Properties/Metadata (Priority, timestamp, expiration,etc..) 3. Headers (extra routing, pre/post-processing,etc..). Messages in our system; From Producers: smart/IoT device events, HA commands, device status and statistics updates; To consumers as: Alerts, notifications, internal triggers, Rest API routes request, logs request, auth request.
+- **Queues**: Messages are stored in queues until they are processed by consumers. This mechanism allows for asynchronous communication and decouples the services involved.
+- **Exchanges**: RabbitMQ uses exchanges to route messages to the appropriate queues based on specific routing rules. This flexibility supports various routing strategies, including direct, topic, and fan-out exchanges. Specifically, Topics Exchanges will be useful for our project as it will allow for easy pattern based filtering of messages based on their binding and routing keys, which will put messages in the right queues, with the right priorities and with the right durability / persistence. 
+- **Producers and Consumers**: Producers are the services generating messages (e.g., alert notifications from sensors), while consumers process these messages (e.g., a logging service or a database handler).
 
