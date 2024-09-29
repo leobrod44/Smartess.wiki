@@ -76,7 +76,7 @@ Our decision to use a relational database is based on several factors:
 - **Stakeholder Preference**: Our stakeholders who have plans on working on this system after our project are familiar with relational database. Using a relational database can make it easier for stakeholders to move foward with the project.
 - **Considerations**: In case where the stakeholders system expands beyond ~100 million rows (not in scope of our project), switching to NoSQL database might be beneficial. 
 
-#### Why PostgreSQL?
+#### Why PostgreSQL over MySQL?
 There are several reasons why we opted for PostgresSQL over MySQL when it comes to picking a database. Here are the 2 main reasons:
 
 - **Open Source**: Unlike MySQL, PostgreSQL is fully open-source. Therefore, we won't need to purchase a license which reduces costs.
