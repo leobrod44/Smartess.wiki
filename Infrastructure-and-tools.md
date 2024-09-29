@@ -57,6 +57,33 @@ Role: RabbitMQ serves as the message broker in our home automation project, faci
 
 - **Channels**: RabbitMQ Channels provide a lightweight virtual connection within a single TCP connection to the RabbitMQ broker, allowing multiple operations (many threads and processes) to occur concurrently without the overhead of establishing multiple actual physical connections **(Similar in design to buffered channels in Golang and how they are designed for goroutine concurrent communication)**. In the context of home automation, a single connection from a hub to RabbitMQ can utilize multiple channels for distinct tasks, such as sending device updates and receiving commands simultaneously, optimizing resource use and efficiency.
 
+### Database: PostgreSQL on Supabase
+
+
+#### Online Hosting
+In order to ease the development process the database will be hosted online. This offers several advantages:
+
+- **Easy Access**: It allows frontend and backend developers to access the database from anywhere without any setup and port-forwarding like in local databases. It also makes it easier to integrate with cloud-based development environments.
+- **Real-time Collaboration**: All team members work with the same dataset simultaneously. This solves the consistency issues that come with working from separate local copies such as data inconsistencies when two devlopper adds a column/table locally for same tasks with different names.
+- **Simplified Setup**: Member can quickly connect without any complex local configurations and disruption from their system. All they need is the database credential and they are able to access the system. It also simplifies the docker setup as we will no longer need a make docker compose file for database setup, for CI/CD pipelines and reduce required resources in developper's computer.
+
+#### Relational Database Choice
+Our decision to use a relational database is based on several factors:
+
+- **Complex Data Relationships**: Our system requires joining multiple tables for creating sophisticated queries while maintaining consistency. In comparison, NoSQL databases requires multiple queries and join at application-level which can lead to data duplication.
+- **ACID Compliance** : ACID (Atomicity, Consistency, Isolation, Durability) is essential for our project as the hubs events are considerent as critical operations. We need to ensure that our system either complete a transaction or it does not/rollback (Atomicity). In addition, we want to update the state of our system upon receiving an event from the hub (consistency). Furthermore, our system will be interacting with multiple sensors in concurrent operations and since we don't want them to interfere with each other (Isolation). At last, we want to keep track of a an event when it is committed to the database so it remains stored (durability). 
+- **Scalability**: While relational databases scale vertically, they can easily handle ~100 million rows before any significant latency issues starts happening. This far exceeds our requirements.
+- **Stakeholder Preference**: Our stakeholders who have plans on working on this system after our project are familiar with relational database. Using a relational database can make it easier for stakeholders to move foward with the project.
+- **Considerations**: In case where the stakeholders system expands beyond ~100 million rows (not in scope of our project), switching to NoSQL database might be beneficial. 
+
+#### Why PostgreSQL?
+There are several reasons why we opted for PostgresSQL over MySQL when it comes to picking a database. Here are the 2 main reasons:
+
+- **Open Source**: Unlike MySQL, PostgreSQL is fully open-source. Therefore, we won't need to purchase a license which reduces costs.
+- **Feature-Rich**: Offers advanced features like:
+    - Full-text search: PostgreSQL offer full-text search with advanced features like phrase search and language-specific stemming where as MySQL can perform full-text search but with limited operations provided by MyISAM and InnoDB storage engines making PostgresSQL a better choice.
+    - JSON support: Both databases support Json data but PostgreSQL offer a better indexing and complex query support than MySQL making it ideal for web applications.
+
 ### Hubs & Broker related backend: Golang programming language
 > Welcome page, docs, playground, tour for Go: *https://go.dev/doc/*
 
