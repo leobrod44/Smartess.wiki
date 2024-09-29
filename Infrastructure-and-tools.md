@@ -1,4 +1,4 @@
-## Backend (Devices & Hubs, Message Broker, Microservices)
+## Backend (Devices & Hubs, Message Broker, Microservices and Database)
 
 ### Home Assistant
 With respect to the stakeholder’s requirements and plans for first release(s); \
