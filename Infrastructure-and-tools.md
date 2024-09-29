@@ -27,3 +27,10 @@ To make HA more accessible; especially for users who may not be as tech-savvy; a
 An **HA daemon will be running on the Hub server components** (Raspberry Pi (RPI) or any Linux-driven centra processing unit, **one per household**) and this is where our layered implementation of Hubs comes in and acts as an interface of HA to the rest of our system. 
 > *For more details about HA, visit the [official Home Assistant website](https://www.home-assistant.io/).*
 
+### Docker & DockerSwarm
+Docker containerization plays a crucial role in the home automation project by encapsulating each component, such as individual hub servers and management tools, within lightweight, portable containers. This approach ensures consistent environments across development, testing, and production, allowing for easy deployment and scaling of services that manage the smart and IoT devices like bulbs and thermostats. By isolating dependencies and configurations Docker enhances the reliability and maintainability of the system, simplifies the management of updates, and facilitates inter-container communications while still keeping them encapsulated. Our Dockerfile (and Images they generate) for hubs would contain the Home Assistant software, any device drivers, communication protocols for messages and servers, etc… 
+</br>
+
+
+
+
