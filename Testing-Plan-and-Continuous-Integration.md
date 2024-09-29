@@ -33,5 +33,5 @@ The **Continuous Integration (CI)** process automates the testing and validation
 - The Docker image is tagged with a version number or commit ID, making it easy to track changes and ensure consistency when deploying or rolling back to previous versions.
 ### 4. Integration Testing
 - Docker Compose: Integration tests are ran in the docker containers to ensure the application and all its dependencies are packaged together in a consistent environment similar at production.
-### 5. Integration Testing
-- Push Image to Registry: if all integration tests pass, the Docker image is pushed to the registry for deployment.
+### 5. Push Image to Registry
+- If all integration tests pass, the Docker image is pushed to the registry for deployment.
