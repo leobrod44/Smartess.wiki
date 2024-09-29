@@ -25,9 +25,13 @@ The **Continuous Integration (CI)** process automates the testing and validation
 - The developer works on a new feature or fixes a bug in a separate branch to avoid affecting the main codebase.
 - Once the work is ready, they push the code to GitHub and open a pull request for review.
 ### 2. GitHub Actions Automatically Triggered
-- Automated Testing: GitHub Actions runs the Jest test suite, which includes unit tests (testing individual components) and integration tests (testing how different parts work together) to ensure the new code functions properly.
+- Automated Testing: GitHub Actions runs the Jest test suite for unit testing (testing individual components) to ensure the new code functions properly.
 - Code Linting: The code is checked with ESLint for style or syntax errors, enforcing best practices and keeping the codebase consistent. Developers must resolve any flagged issues before the pull request can be merged.
-- Code Coverage Check: GitHub Actions verifies that tests cover at least a certain % threshold of the code. If the coverage falls below this threshold, the pipeline fails, and the developer is prompted to add additional tests.
+- Code Coverage Check: GitHub Actions verifies that our unit tests cover at least a certain % threshold of the components. If the coverage falls below this threshold, the pipeline fails, and the developer is prompted to add additional tests.
 ### 3. Building with Docker
 - Once the tests and linting checks pass, the application is built into a Docker image. This image contains the application and all its dependencies, ensuring it can run in a consistent environment, regardless of where it is deployed (development, testing, or production).
 - The Docker image is tagged with a version number or commit ID, making it easy to track changes and ensure consistency when deploying or rolling back to previous versions.
+### 4. Integration Testing
+- Docker Compose: Integration tests are ran in the docker containers to ensure the application and all its dependencies are packaged together in a consistent environment similar at production.
+### 5. Integration Testing
+- Push Image to Registry: if all integration tests pass, the Docker image is pushed to the registry for deployment.
