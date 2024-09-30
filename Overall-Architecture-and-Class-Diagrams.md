@@ -6,7 +6,8 @@
 - The message broker contains queues for consumers to retrieve messages asynchronously, ensuring that they can process data at their own pace while allowing producers to continue sending messages without waiting for consumers to be ready. It contains an event broker that facilitates the routing of messages to their appropriate queues (exchange). The relationship between the exchange and the queue is called binding. It defines the rules based on routing keys and patterns.
 - Queues are subscribed by managers(consumers) contained in the message broker. Consumers will consist of persistence, alert service, log manager, notification manager, chat messages, and announcements. Not all services scale in parallel the same way and have different runtime so we need these systems decoupled through the message broker; each consumer can retrieve their appropriate data individually and process the information independently.
 - While the message broker can manage asynchronous communication between our different components and services, some data must have persistence. RabbitMQ has limited persistence and thus, a PostgreSQL database is required to store these appropriate data. Both persistence, from the message broker, and the web application will make requests to a REST api that manages this database.
-- 
+
+<br/>
 
 ### 2. Components:
 
@@ -34,6 +35,8 @@ Consumers consists of:
 #### 2.4 Database
 PostgreSQL database to store long-term data.
 
+<br/>
+
 ### 3. Layers of Our System:
 
 #### 3.1 Presentation Layer
@@ -51,3 +54,8 @@ PostgreSQL database to store long-term data.
 #### 3.4 Infrastructure Layer
 - **Components**: Message Broker infrastructure, Database, Networking
 - **Function**: Provides support and resources for other layers.
+
+<br/>
+
+### 4. Domain Model
+![image](https://github.com/user-attachments/assets/9e42b746-d7af-441b-8495-f5684c583b7c)
