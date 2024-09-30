@@ -179,9 +179,28 @@ Action items:
 
 ***
 
-## September 28 2024
+## September 25th 2024 [Backend Clarification Meeting of progress & work]
 
-#Backend Meeting
+Attendance:  leo brodeur,  antoine cantin, ryan li
+
+Absent: None
+
+Note taker: Antoine Cantin
+
+Notes:
+* Clarified interpretations of stakeholder notes, requirements, expected communication architecture, ...
+* Determined and clarified roles & infrastructure in first releases for hardware, middlewares, communication protocols
+* Made plans for future migration for different type and distribution of persistence in some layers of architecture
+* Made plans for future deployment on cloud and using other specific tools; Also considered grants, pricing etc for such tools.
+
+Action items:
+* Start working on certain Hub related tasks as github issues for next iterations 
+* Make sure personas, use cases and any other project artifacts align with new interpretation of backend roles e.g. types of users, message broker setup with RabbitMQ, etc...
+* Formalize personal docs, notes and the github wikis regarding architecture + infrastructure & tools
+* Confirm new wiki pages are alright regarding some aspects of: Architecture, tools, CI/CD, Coding standards
+
+## September 28th 2024 [Backend (Hubs & Home Automation system) Meeting]
+
 
 Attendance: ryan li, leo brodeur, renaud senecal, antoine cantin
 
