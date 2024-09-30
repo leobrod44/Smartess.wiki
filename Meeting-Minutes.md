@@ -176,3 +176,29 @@ Action items:
   * Personas
   * Risks
   * Testing Plan and Continuous Integration
+
+***
+
+## September 25 2024
+
+#Backend Meeting
+
+Attendance: ryan li, leo brodeur, renaud senecal, antoine cantin
+
+Absent: none
+
+Note taker: Ryan Li
+
+Notes: 
+* Discussed about CI/CD workflow
+* Discussed about RabbitMQ tools
+* Discussed about current architecture and possible migration of architecture in the future
+* Discussed about database options for long-term data storage independent of current supabase PostgreSQL
+* Discussed about splitting team between website and hub
+
+Action items: 
+* Initial hub codebase
+* Decision on future architecture
+* Setting up possible meeting with stakeholder in person
+* Overarching diagram changes
+* Wiki changes
