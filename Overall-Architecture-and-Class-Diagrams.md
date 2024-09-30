@@ -7,6 +7,9 @@
 - Queues are subscribed by managers(consumers) contained in the message broker. Consumers will consist of persistence, alert service, log manager, notification manager, chat messages, and announcements. Not all services scale in parallel the same way and have different runtime so we need these systems decoupled through the message broker; each consumer can retrieve their appropriate data individually and process the information independently.
 - While the message broker can manage asynchronous communication between our different components and services, some data must have persistence. RabbitMQ has limited persistence and thus, a PostgreSQL database is required to store these appropriate data. Both persistence, from the message broker, and the web application will make requests to a REST api that manages this database.
 
+**Role of Message Broker**
+A message broker facilitates the real-time event processing by decoupling of systems. It acts as an intermediary between applications and services, eliminating interaction with each other. Services can go offline without affecting the entire system. It also introduces asynchronous communication, which is important for performance in high-latency or resource-constrained environments. The message broker is more suited for horizontal scaling. It has fault tolerance with its buffers from the queue and balances load by distributing messages to consumers.
+
 <br/>
 
 ### 2. Components:
