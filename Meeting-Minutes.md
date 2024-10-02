@@ -221,3 +221,24 @@ Action items:
 * Setting up possible meeting with stakeholder in person
 * Overarching diagram changes
 * Wiki changes
+
+***
+
+## October 2nd 2024
+
+HUB Team Meeting
+
+Attendance: ryan li, leo brodeur, renaud senecal, antoine cantin
+Absent: none
+Note taker: Ryan Li
+
+Notes:
+Making task for hub team
+Decided on what needs to be done first (logging system, server, setting up hub)
+Talking about security
+Formatter, linter, code name convention, test convention
+
+Action items:
+Initial hub server set up
+Initial logging system setup
+
