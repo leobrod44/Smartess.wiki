@@ -242,11 +242,12 @@ Action items:
 * Initial hub server set up
 * Initial logging system setup
 
+
+**Web app Team meeting**
+
 Attendance: Lauren rigante, layana tounsi, , tuan anh pham, abdullah amir,, matthew flaherty, charles eimer
 
 Absent: none
-
-**Web app Team meeting**
 
 Note taker: Charles Eimer
 
