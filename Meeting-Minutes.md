@@ -226,7 +226,7 @@ Action items:
 
 ## October 2nd 2024
 
-## **HUB Team Meeting**
+### **HUB Team Meeting**
 
 Attendance: ryan li, leo brodeur, renaud senecal, antoine cantin
 Absent: none
@@ -243,7 +243,7 @@ Action items:
 * Initial logging system setup
 
 
-## **Web app Team meeting**
+### **Web app Team meeting**
 
 Attendance: Lauren rigante, layana tounsi, , tuan anh pham, abdullah amir,, matthew flaherty, charles eimer
 
