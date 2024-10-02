@@ -262,7 +262,7 @@ Action items:
 * Assign doable user stories among us to be written following a certain structure
   * US 4.1 (Charles)
   * US 6.2 
-  * US 6.3 
+  * US 6.3 (Matt)
   * US 6.5 
 
 
