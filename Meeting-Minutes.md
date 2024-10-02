@@ -274,5 +274,5 @@ Assign Figmas to be completed and approved by David before EOS
 * US 4.1
 * US 5.1 (Lauren)
 
-
+**Please read the user stories under requirement 3, and leave comments if you agree/disagree BEFORE tuesday when we present them to dave**
 
