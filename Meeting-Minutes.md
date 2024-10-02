@@ -242,3 +242,27 @@ Action items:
 * Initial hub server set up
 * Initial logging system setup
 
+Attendance: Lauren rigante, layana tounsi, , tuan anh pham, abdullah amir,, matthew flaherty, charles eimer
+
+Absent: none
+
+Web application Team meeting
+
+Note taker: Charles Eimer
+
+Notes:
+* Added user stories to the backlog for Iteration 2 
+* Assigned user stories for Iteration 2
+
+Action items: 
+* Create containerization for frontend and backend
+* Set up Logging for project
+* Assign doable user stories among us to be written following a certain structure
+  * US 4.1 (Charles)
+  * US 6.2 
+  * US 6.3 
+  * US 6.5 
+
+
+
+
