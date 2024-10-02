@@ -252,19 +252,27 @@ Absent: none
 Note taker: Charles Eimer
 
 Notes:
-* Added user stories to the backlog for Iteration 2 
-* Assigned user stories for Iteration 2
+* Added user stories to the backlog for Iteration 2 and 3
+* Assigned user stories and tasks for Iteration 2
 
 Action items: 
 * Configure containerization for frontend and backend
 * Configure Logging for project
 * Set up CI pipelines
-* Assign doable user stories among us to be written following a certain structure
+* Discuss Tailwind CSS, naming conventions,  the file structuring
+
+Assign doable user stories among us to be written following a certain structure. These US must be written and discussed before EOS (end of sprint)
   * US 4.1 (Charles)
   * US 6.2 
   * US 6.3 (Matt)
   * US 6.5 
+  * US 5.1 (Lauren)
 
+Assign Figmas to be completed and approved by David before EOS
+* US 1.2 (Charles)
+* US 3.1
+* US 4.1
+* US 5.1 (Lauren)
 
 
 
