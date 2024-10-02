@@ -256,8 +256,9 @@ Notes:
 * Assigned user stories for Iteration 2
 
 Action items: 
-* Create containerization for frontend and backend
-* Set up Logging for project
+* Configure containerization for frontend and backend
+* Configure Logging for project
+* Set up CI pipelines
 * Assign doable user stories among us to be written following a certain structure
   * US 4.1 (Charles)
   * US 6.2 
