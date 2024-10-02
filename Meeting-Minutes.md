@@ -233,12 +233,12 @@ Absent: none
 Note taker: Ryan Li
 
 Notes:
-Making task for hub team
-Decided on what needs to be done first (logging system, server, setting up hub)
-Talking about security
-Formatter, linter, code name convention, test convention
+* Making task for hub team
+* Decided on what needs to be done first (logging system, server, setting up hub)
+* Talking about security
+* Formatter, linter, code name convention, test convention
 
 Action items:
-Initial hub server set up
-Initial logging system setup
+* Initial hub server set up
+* Initial logging system setup
 
