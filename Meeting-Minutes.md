@@ -263,9 +263,9 @@ Action items:
 
 Assign doable user stories among us to be written following a certain structure. These US must be written and discussed before EOS (end of sprint)
   * US 4.1 (Charles)
-  * US 6.2 
+  * US 6.2 (Layana)
   * US 6.3 (Matt)
-  * US 6.5 
+  * US 6.5 (Tuan)
   * US 5.1 (Lauren)
 
 Assign Figmas to be completed and approved by David before EOS
