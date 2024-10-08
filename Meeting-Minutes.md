@@ -270,7 +270,7 @@ Assign doable user stories among us to be written following a certain structure.
 
 Assign Figmas to be completed and approved by David before EOS
 * US 1.2 (Charles)
-* US 3.1
+* US 3.1 (lauren)
 * US 4.1 (lauren)
 * US 5.1 (Lauren)
 
