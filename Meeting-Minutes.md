@@ -306,4 +306,21 @@ Action Items:
 
 * Finish iteration 2 tasks
 
+### Hub team meeting:
 
+Attendance: Whole hub team (Antoine, Leo, Ryan, Renaud)
+
+Absence: None
+
+Note taker : Antoine Cantin
+
+Notes + Plan for next meeting:
+
+* Talk and plan about hub team meeting next day (october 10th)
+* Discuss options for hosting and early development in Go
+* Discuss interactions between website gateway & routes and the hub backend
+
+Action Items:
+
+* Setup simple firebase/nosql mock db to add another layer of persistence to rabbitmq
+* Keep setting up libraries and experiment... Branch out temporarily from hub/rabbitmq related branch & commits
