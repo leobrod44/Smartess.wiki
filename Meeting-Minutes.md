@@ -276,3 +276,34 @@ Assign Figmas to be completed and approved by David before EOS
 
 **Please read the user stories under requirement 3, and leave comments if you agree/disagree BEFORE tuesday when we present them to dave**
 
+## October 9th 2024
+### Joint Meeting:
+
+Attendance: Lauren rigante, layana tounsi, leo brodeur, tuan anh pham, abdullah amir, antoine cantin, ryan li, matthew flaherty, renaud senecal, charles eimer
+
+Absent: none
+
+Note Taker: Layana
+
+Notes:
+
+* Standup round table to get team progress updates
+* Discussed Docker Issue 
+* Discuss logging and setting it up 
+
+Action Items:
+
+* None
+
+### Website team meetings:
+Notes:
+
+* Versa set up
+* Follow up Iteration 2 tasks and sort backlog
+* Linking commit messages to issues 
+
+Action Items:
+
+* Finish iteration 2 tasks
+
+
