@@ -324,3 +324,50 @@ Action Items:
 
 * Setup simple firebase/nosql mock db to add another layer of persistence to rabbitmq
 * Keep setting up libraries and experiment... Branch out temporarily from hub/rabbitmq related branch & commits
+
+## October 16th 2024
+### Joint Meeting:
+
+Present: Antoine, Abdullah, Charles, Lauren, Layana, Ryan, Tuan
+
+Absent:  Renaud, Leo, Matthew
+
+Note taker: Layana
+
+Notes: 
+* Hub follow up and backend structure discussion
+* Round table for updates 
+* Retro recap 
+* Discussion about mongo DB and why it was chosen
+
+### Website Meeting:
+
+Notes: 
+* Backlog planning for this sprint
+* Figma task distribution for iteration 3
+* Coding tasks distribution for iteration 3
+* Responsiveness of dashboard
+* Big & small search bar on dashboard page
+* Pop up or page to individual tickets page - decided on page
+
+Action Items:
+
+1- update wiki pages to add MongoDB
+
+2- Someone from Website backend to read US 3.1-3.6 and add the missing backend tasks
+
+3- Do Figmas for next iterations:  
+
+* US 3.1 (Layana)
+
+*  US 6.1 (Charles)
+
+4- Ask Dave about: 
+
+   * The different search bars on the dashboard page
+
+   * How they want the dashboard to act on mobile phones or smaller screens ( responsiveness )
+
+5- Link #49 to US 6.4 on GitHub
+
+6- Make a task on github for adding hover effect for buttons 
