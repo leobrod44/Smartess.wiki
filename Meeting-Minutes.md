@@ -373,7 +373,7 @@ Action Items:
 6- Make a task on github for adding hover effect for buttons 
 
 ## October 17th 2024
-### Joint Meeting:
+### Backend Meeting:
 
 Attendance: leo brodeur, antoine cantin, ryan li, matthew flaherty, renaud senecal
 
