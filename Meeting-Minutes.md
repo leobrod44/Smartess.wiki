@@ -371,3 +371,22 @@ Action Items:
 5- Link #49 to US 6.4 on GitHub
 
 6- Make a task on github for adding hover effect for buttons 
+
+## October 17th 2024
+### Joint Meeting:
+
+Attendance: leo brodeur, antoine cantin, ryan li, matthew flaherty, renaud senecal
+
+Absent: abdullah amir
+
+Note Taker: Renaud
+
+Notes:
+
+* First bi-weekly meeting with backend stakeholder
+* Discussed backend progress / what has been completed
+* Answer any questions from stakeholder
+
+Action Items:
+
+* None
