@@ -390,3 +390,54 @@ Notes:
 Action Items:
 
 * None
+
+## October 23rd 2024
+### Joint Meeting:
+
+Present: Everyone
+
+Absent:  None
+
+Note taker: Abdullah
+
+Notes: 
+* Hub follow up and smartessweb discussion
+* Summary of the hub and the web team.
+* Discussion for how both of these sub-projects will communicate with each other.
+
+### Website Meeting:
+
+Notes: 
+* Discuss about task division for backend
+* Make PRs
+* Discuss how and what tests need to be performed by release 1.
+* Discuss deployment.
+
+Action Items:
+
+1- Reorganize Docker files for web side.
+
+2- Implement backend side for the following pages: Start a project, Logged in Navbar, Unit Component.
+
+3- Organize a robust API to allow communicatation between frontend and backend.
+
+4- Deploy the server on vercel.
+
+6- Make a task on github for adding hover effect for buttons 
+
+## October 23rd 2024
+### Backend Meeting:
+
+Attendance: 
+
+Absent: 
+
+Note Taker: 
+
+Notes:
+
+*
+
+Action Items:
+
+* None
