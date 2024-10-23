@@ -423,7 +423,7 @@ Action Items:
 
 4- Deploy the server on vercel.
 
-6- Make a task on github for adding hover effect for buttons 
+5- Make a task on github for adding hover effect for buttons 
 
 ## October 23rd 2024
 ### Backend Meeting:
