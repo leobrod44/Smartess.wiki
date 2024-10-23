@@ -394,7 +394,7 @@ Action Items:
 ## October 23rd 2024
 ### Joint Meeting:
 
-Present: Everyone
+Present: Renaud, Ryan, Antoine, Leo, Abdullah, Matt, Lauren, Tuan, Charles, Layana
 
 Absent:  None
 
