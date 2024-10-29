@@ -441,3 +441,14 @@ Notes:
 Action Items:
 
 * None
+
+## October 29 2024
+### Website team meeting with stakeholders
+
+Attendance: Charles, Layana , Lauren, Tuan
+Absent: Matt, Abdullah
+
+Notes: 
+ Website progress demo and file structure
+
+Action Items : None
