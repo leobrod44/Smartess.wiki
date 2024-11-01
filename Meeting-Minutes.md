@@ -477,7 +477,9 @@ Action Items:
 ## November 1 2024
 ### Joint Meeting:
 Present: Leo, Layana, Lauren, Charles, Antoine, Ryan, Tuan, Renaud, Matt
+
 Absent: Abdullah
+
 Note taker Ryan
 
 Notes
