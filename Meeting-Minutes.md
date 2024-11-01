@@ -454,13 +454,13 @@ Notes:
 Action Items : None
 
 ## October 30th 2024
-### Backend Meeting:
+### Backend Meeting for PRs and Progress in architecture:
 
-Attendance: 
+Attendance: Antoine Ryan Renaud Leo
 
-Absent: 
+Absent: None
 
-Note Taker: 
+Note Taker: Antoine
 
 Notes:
 
@@ -468,4 +468,8 @@ Notes:
 
 Action Items:
 
-* None
+* Merge Mongo PR
+* Merge infrastructure PR
+* Merge mock PR
+* Split next backend tasks between one another
+* Fix issues and agree on structure
