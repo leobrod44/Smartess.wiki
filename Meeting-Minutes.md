@@ -428,19 +428,23 @@ Action Items:
 ## October 23rd 2024
 ### Backend Meeting:
 
-Attendance: 
+Attendance: Antoine Ryan Renaud Leo
 
-Absent: 
+Absent: None
 
-Note Taker: 
+Note Taker: Renaud
 
 Notes:
 
-*
+* Dividing work for mock hubs
+* Message structure from Home Assistant events
+* Talk about PRs/branches
 
 Action Items:
 
-* None
+* Create mock hub for those without physical hubs
+* Create mongo db
+* Create mock mongo hub to log events to mongo
 
 ## October 29 2024
 ### Website team meeting with stakeholders
