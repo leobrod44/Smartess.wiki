@@ -473,3 +473,24 @@ Action Items:
 * Merge mock PR
 * Split next backend tasks between one another
 * Fix issues and agree on structure
+
+## November 1 2024
+### Joint Meeting:
+Present: Leo, Layana, Lauren, Charles, Antoine, Ryan, Tuan, Renaud, Matt
+Absent: Abdullah
+Note taker Ryan
+
+Notes
+* demo discussion , splitting the video btwn hub and website
+* planning for release
+* grading scheme discussion
+* Project biggest risk suggestions (safety and security) 
+
+Action items: for release 1:
+* Review wiki pages and get em ready for submission
+* Add last part of read me -getting started guide
+* Fill out peer evaluation ( 1 for each team member )
+* Fill out slides
+* Ask stakeholders to give us the pricing details for the project
+* Fill out your designated section from the slides
+* Finish testing and coding for the sprint
