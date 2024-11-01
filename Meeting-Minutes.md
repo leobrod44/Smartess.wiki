@@ -452,3 +452,20 @@ Notes:
  Website progress demo and file structure
 
 Action Items : None
+
+## October 30th 2024
+### Backend Meeting:
+
+Attendance: 
+
+Absent: 
+
+Note Taker: 
+
+Notes:
+
+*
+
+Action Items:
+
+* None
