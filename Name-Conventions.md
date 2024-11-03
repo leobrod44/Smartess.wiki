@@ -1,44 +1,32 @@
-# Naming Convention
-To ensure readability, consistency, and maintainability in our TypeScript and Next.js project, we have adopted specific naming conventions. Below are the common guidelines we will follow:
+# Website
+To ensure readability, consistency, and maintainability in the web portion of our project (built with Next.js, Node.js, and Express.js), we have adopted specific naming conventions. Below are the common guidelines we will follow:
 
-<br />
+## Front End (Next.js)
 
-## 1. File Naming
-
-<br />
+### 1. File Naming
 
 - **Components**: Use **PascalCase** for React component files.
   - Example:
     - ```Header.tsx``` for a header component.
     - ```UserProfile.tsx``` for a user profile component.
 
-<br />
-
-- **Pages**: Use **kebab-case** (all lowercase with dashes) for ```pages``` within the pages directory.
+- **Routes**: Use **kebab-case** (all lowercase with dashes) for files representing routes within the relevant directories.
   - Example:
-    - ```index.tsx``` → accessed via ```/```
-    - ```about-us.tsx``` → accessed via ```/about-us```
-    - ```user-profile.tsx``` → accessed via ```/user-profile```
-
-<br />
+    - ```page.tsx``` → accessed via ```/```
+    - ```about-us/page.tsx``` → accessed via ```/about-us```
+    - ```user-profile/page.tsx``` → accessed via ```/user-profile```
 
 - **Hooks and Utility Functions**: Use **camelCase** for utility files and custom hooks.
   - Example:
     - ```useAuth.ts``` for a custom hook handling authentication.
     - ```formatDate.ts``` for a utility function formatting dates.
 
-<br />
-
 - **API Routes**: Use **kebab-case** (all lowercase with dashes) for API routes.
   - Example:
     - ```/api/login.ts``` → accessed via ```/api/login```
     - ```/api/user/get-details.ts``` → accessed via ```/api/user/get-details```
 
-<br />
-
-## 2. Component and Function Naming
-
-<br />
+### 2. Component and Function Naming
 
 - **Components**: Use **PascalCase** for React component functions and filenames.
   - Example:
@@ -49,8 +37,6 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     }
     ```
 
-<br />
-
 - **Hooks**: Use **camelCase**, always starting with ```use``` for custom hooks.
   - Example:
     ```TypeScript
@@ -58,8 +44,6 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
       // custom hook logic
     }
     ```
-
-<br />
 
 - **Utility Functions**: Use **camelCase** for general utility functions.
   - Example:
@@ -69,11 +53,7 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     }
     ```
 
-<br />
-
-## 3. Type and Interface Naming
-
-<br />
+### 3. Type and Interface Naming
 
 - **Types**: Use **PascalCase** for defining TypeScript types.
   - Example:
@@ -85,8 +65,6 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     };
     ```
 
-<br />
-
 - **Interfaces**: Use **PascalCase**, optionally prefixing with an ```I``` for interfaces (though not required by convention).
   - Example:
     ```TypeScript
@@ -97,11 +75,7 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     }
     ```
 
-<br />
-
-## 4. Variable and Constant Naming
-
-<br />
+### 4. Variable and Constant Naming
 
 - **Variables**: Use **camelCase** for declaring variables.
   - Example:
@@ -110,8 +84,6 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     let userName = "John Doe";
     ```
 
-<br />
-
 - **Constants**: Use **UPPERCASE** with underscores separating words for constants.
   - Example:
     ```Typescript
@@ -119,11 +91,7 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     const MAX_RETRIES = 5;
     ```
 
-<br />
-
-## 5. Props and State Naming
-
-<br />
+### 5. Props and State Naming
 
 - **Props**: Use **PascalCase** for prop types in components (with TypeScript's ```type``` or ```interface```).
   - Example:
@@ -139,8 +107,6 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     }
     ```
 
-<br />
-
 - **State Variables**: Use **camelCase** for state variables and setters.
   - Example:
     ```Typescript
@@ -148,11 +114,7 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     const [isLoggedIn, setIsLoggedIn] = useState<boolean>(false);
     ```
 
-<br />
-
-## 6. Enums
-
-<br />
+### 6. Enums
 
 - Use **PascalCase** for the enum name and **UPPERCASE** for values.
   - Example:
@@ -170,20 +132,63 @@ To ensure readability, consistency, and maintainability in our TypeScript and Ne
     }
     ```
 
-<br />
+## Backend (Node.js and Express.js)
 
-## 7. File Structure
+### 1. File Naming
 
-<br />
+- **Controllers**: Use **camelCase** for controller files.
+  - Example: ```userController.js```
+    ```JavaScript
+    // userController.js
+    const getUserProfile = (req, res) => { /* logic */ };
+    const updateUserDetails = (req, res) => { /* logic */ };
+    module.exports = { getUserProfile, updateUserDetails };
+    ```
 
-- **Pages**: The ```pages``` directory in Next.js uses a file-based routing system. Use **kebab-case** for page names that map directly to the URL.
+- **Routes**: Use **camelCase** for route files.
+  - Example: ```userRoutes.js```
+    ```JavaScript
+    // userRoutes.js
+    const express = require('express');
+    const router = express.Router();
+    const { getUserProfile } = require('./UserController');
+
+    router.get('/profile', getUserProfile);
+    module.exports = router;
+    ```
+
+### 2. Function and Class Naming
+
+- **Middleware**: Use **camelCase** for middleware functions.
+  - Example: ```authenticate.js```
+    ```JavaScript
+    // authenticate.js
+    const authenticate = (req, res, next) => { /* logic */ };
+    module.exports = authenticate;
+    ```
+
+### 3. API Endpoint Naming
+
+- Use **kebab-case** for endpoints.
   - Example:
-    - ```/pages/about-us.tsx``` → available at ```/about-us```
-    - ```/pages/blog/[slug].tsx``` → dynamic route for blog posts, available at ```/blog/my-first-post```
+    ```JavaScript
+    // userRoutes.js
+    router.post('/register', (req, res) => { /* logic */ });
+    router.put('/update/:id', (req, res) => { /* logic */ });
+    ```
+
+### 4. Constants and Configurations Naming
+
+- Use **UPPERCASE** for constants.
+  - Example:
+    ```JavaScript
+    // config.js.js
+    const DATABASE_URL = 'mongodb://localhost:27017/app';
+    const JWT_SECRET = 'your_jwt_secret_key';
+    module.exports = { DATABASE_URL, JWT_SECRET };
+    ```
 
 <br />
 
-- **API Routes**: Follow the same convention, but files are placed under ```/pages/api```.
-  - Example:
-    - ```/pages/api/user/create.ts``` → available at ```/api/user/create```
-    - ```/pages/api/posts/[id].ts``` → dynamic API route, available at ```/api/posts/123```
+## Hub
+To Do
