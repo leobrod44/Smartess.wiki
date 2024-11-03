@@ -62,3 +62,8 @@ PostgreSQL database to store long-term data.
 
 ### 4. Domain Model
 ![image](https://github.com/user-attachments/assets/9e42b746-d7af-441b-8495-f5684c583b7c)
+
+
+### 5. Database Schema
+![db](https://github.com/user-attachments/assets/6b411b96-10a6-400c-af0b-22a82a2d9d06)
+
