@@ -501,8 +501,8 @@ Action items: for release 1:
 * Fill out your designated section from the slides
 * Finish testing and coding for the sprint
 
-November 6 2024
-Joint Meeting:
+## November 6 2024
+###Joint Meeting:
 Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud
 
 Absent: Layana Matt
@@ -511,11 +511,10 @@ Note taker Charles
 
 Notes
 
-Final Demo discussion
-Discussing Final release plan 
-Action items: for release 1:
+*Final Demo discussion
+*Discussing Final release plan 
 
-Review wiki pages and get em ready for submission
-Finish read me -getting started guide
-Finish demo out slides
-Finish testing and coding for the sprint
+Action items: for release 1:
+*Finish read me -getting started guide
+*Finish demo out slides
+*Finish testing and coding for the sprint
