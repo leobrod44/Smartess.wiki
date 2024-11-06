@@ -511,10 +511,10 @@ Note taker Charles
 
 Notes
 
-*Final Demo discussion
-*Discussing Final release plan 
+* Final Demo discussion
+* Discussing Final release plan 
 
 Action items: for release 1:
-*Finish read me -getting started guide
-*Finish demo out slides
-*Finish testing and coding for the sprint
+* Finish read me -getting started guide
+* Finish demo out slides
+* Finish testing and coding for the sprint
