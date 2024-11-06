@@ -502,7 +502,7 @@ Action items: for release 1:
 * Finish testing and coding for the sprint
 
 ## November 6 2024
-###Joint Meeting:
+### Joint Meeting:
 Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud
 
 Absent: Layana Matt
