@@ -505,7 +505,7 @@ Action items: for release 1:
 ### Joint Meeting:
 Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud
 
-Absent: Layana Matt
+Absent: Layana, Matt, Leo
 
 Note taker Charles
 
