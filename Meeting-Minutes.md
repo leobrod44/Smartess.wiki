@@ -500,3 +500,22 @@ Action items: for release 1:
 * Ask stakeholders to give us the pricing details for the project
 * Fill out your designated section from the slides
 * Finish testing and coding for the sprint
+
+November 6 2024
+Joint Meeting:
+Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud
+
+Absent: Layana Matt
+
+Note taker Charles
+
+Notes
+
+Final Demo discussion
+Discussing Final release plan 
+Action items: for release 1:
+
+Review wiki pages and get em ready for submission
+Finish read me -getting started guide
+Finish demo out slides
+Finish testing and coding for the sprint
