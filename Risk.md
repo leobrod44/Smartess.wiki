@@ -14,6 +14,6 @@
 * In order to mitigate this, we will regularly engage with stakeholders in requirements gathering,  validation, sprint planning and refinements.
 * The initial scope for each feature will be smaller and increase as knowledge is gained on requirements and features delivery.
 
-- **Mitigated through: [Continuous Stakeholder communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
+- **Mitigated through: [Continuous stakeholder / team communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
 
 
