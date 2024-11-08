@@ -1,8 +1,8 @@
 **Integration challenges upon integrating new system components to the existing Smartess mobile infrastructure and hardware**
 * In order to mitigate this, testing newly developed features early and regularly upon the integration will help resolve and mitigate system conflicts.
 
-**Mitigated through:[Vercel Integration for Continuous Deployment](https://github.com/leobrod44/Smartess/issues/28)**
-Mitigated through:[CI Pipelines](https://github.com/leobrod44/Smartess/issues/19)
+- **Mitigated through:[Vercel Integration for Continuous Deployment](https://github.com/leobrod44/Smartess/issues/28)**
+- **Mitigated through:[CI Pipelines](https://github.com/leobrod44/Smartess/issues/19)**
 
 **User Data privacy and security when handling sensitive user data.**
 * In order to mitigate this, implementing stringent security mechanism to secure user data, ensuring proper user authentication and by the use  a VPN to access resources across the network. 
