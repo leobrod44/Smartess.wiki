@@ -8,7 +8,7 @@
 
 **User Data, authentification when handling sensitive user data.**
 * In order to mitigate this, implementing stringent security mechanism to ensure protection of user data 
-* Ensuring proper user authentication in determining user access to critical data. 
+* In order to mitigate this, ensuring proper user authentication in determining user access to critical data. 
 
 
 **Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
