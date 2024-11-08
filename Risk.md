@@ -1,7 +1,7 @@
 **Integration challenges upon integrating new system components to the existing Smartess mobile infrastructure and hardware**
 * In order to mitigate this, testing newly developed features early and regularly upon the integration will help resolve and mitigate system conflicts.
 
-Mitigate partially through: [Issue](https://github.com/leobrod44/Smartess/issues/28)
+**Mitigated through: [Issue](https://github.com/leobrod44/Smartess/issues/28)**
 
 
 **User Data privacy and security when handling sensitive user data.**
