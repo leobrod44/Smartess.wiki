@@ -1,17 +1,17 @@
 **Integration challenges upon integrating new system components to the existing Smartess mobile infrastructure and hardware**
-* In order to mitigate this, testing newly developed features early and regularly upon the integration will help resolve and mitigate system conflicts.
+* In order to mitigate this, testing newly developed features early and regularly upon their integration mitigate potential integration conflicts.
 
 - **Mitigated through: [Incremental development](https://github.com/leobrod44/Smartess/issues/21)**
 - **Mitigated through: [Logging](https://github.com/leobrod44/Smartess/issues/27)**
 - **Mitigated through: [Vercel Integration for Continuous Deployment](https://github.com/leobrod44/Smartess/issues/28)**
 - **Mitigated through: [CI Pipelines](https://github.com/leobrod44/Smartess/issues/19)**
 
-**User Data privacy and security when handling sensitive user data.**
-* In order to mitigate this, implementing stringent security mechanism to secure user data, ensuring proper user authentication and by the use  a VPN to access resources across the network. 
+**User Data, authentification when handling sensitive user data.**
+* In order to mitigate this, implementing stringent security mechanism to secure protection of user data while ensuring proper user authentication. 
 
 
 **Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
-* In order to mitigate this, we will regularly engage with stakeholders in requirements gathering,  validation, sprint planning and refinements.
+* In order to mitigate this, regularly engaging with stakeholders in requirements gathering,  validation, sprint planning and refinements.
 * The initial scope for each feature will be smaller and increase as knowledge is gained on requirements and features delivery.
 
 - **Mitigated through: [Continuous stakeholder / team communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
