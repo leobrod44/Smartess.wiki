@@ -503,7 +503,7 @@ Action items: for release 1:
 
 ## November 6 2024
 ### Joint Meeting:
-Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud
+Present: Lauren, Charles, Antoine, Ryan, Tuan, Renaud, Abdullah
 
 Absent: Layana, Matt, Leo
 
@@ -512,7 +512,8 @@ Note taker Charles
 Notes
 
 * Final Demo discussion
-* Discussing Final release plan 
+* Discussing Final release 1 plan 
+* Adjustments and splitting remaining parts based on grading scheme
 
 Action items: for release 1:
 * Finish read me -getting started guide
