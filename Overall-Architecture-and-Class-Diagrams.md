@@ -65,5 +65,6 @@ PostgreSQL database to store long-term data.
 
 
 ### 5. Database Schema
-![db](https://github.com/user-attachments/assets/6b411b96-10a6-400c-af0b-22a82a2d9d06)
+<img width="872" alt="Smartess_db" src="https://github.com/user-attachments/assets/55011f4c-ea77-4f3e-a00c-412d96b67427">
+
 
