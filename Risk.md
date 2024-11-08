@@ -12,7 +12,7 @@
 * In order to mitigate this, implementing stringent security mechanism to ensure protection of user data 
 * In order to mitigate this, ensuring proper user authentication in determining user access to critical data. 
 
-- **Mitigated through: [User Authentification](https://github.com/leobrod44/Smartess/issues/19)**
+- **Mitigated through: [User Authentification](https://github.com/leobrod44/Smartess/issues/96)**
 
 **Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
 * In order to mitigate this, regularly engaging with stakeholders in requirements gathering,  validation, sprint planning and refinements.
