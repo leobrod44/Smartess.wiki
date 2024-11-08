@@ -14,10 +14,6 @@
 * In order to mitigate this, we will regularly engage with stakeholders in requirements gathering,  validation, sprint planning and refinements.
 * The initial scope for each feature will be smaller and increase as knowledge is gained on requirements and features delivery.
 
-
-**Technical debt accumulation and scope creep through rushed development and poor code quality resulting in costly future changes.**
-* In order to mitigate this, we will adopt best practices in code quality by use of code reviews, unit tests, continuous integration, documentation throughout each feature implemented and proper sprint planning. 
+- **Mitigated through: [Continuous Stakeholder communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
 
 
-**To Add**:
-Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence)
