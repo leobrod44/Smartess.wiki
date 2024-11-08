@@ -2,7 +2,8 @@
 * In order to mitigate this, testing newly developed features early and regularly upon their integration mitigates potential integration conflicts.
 
 - **Mitigated through: [Incremental development](https://github.com/leobrod44/Smartess/issues/21)**
-- **Mitigated through: [Logging](https://github.com/leobrod44/Smartess/issues/27)[Logging Library](https://github.com/leobrod44/Smartess/issues/27)**
+- **Mitigated through: [Logging](https://github.com/leobrod44/Smartess/issues/27)**
+- **Mitigated through: [Logging Library](https://github.com/leobrod44/Smartess/issues/27)**
 - **Mitigated through: [Vercel Integration for Continuous Deployment](https://github.com/leobrod44/Smartess/issues/28)**
 - **Mitigated through: [CI Pipelines](https://github.com/leobrod44/Smartess/issues/19)**
 
