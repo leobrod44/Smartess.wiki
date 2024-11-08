@@ -1,5 +1,5 @@
 **Integration challenges upon integrating new system components to the existing Smartess mobile infrastructure and hardware**
-* In order to mitigate this, testing newly developed features early and regularly upon their integration mitigate potential integration conflicts.
+* In order to mitigate this, testing newly developed features early and regularly upon their integration mitigates potential integration conflicts.
 
 - **Mitigated through: [Incremental development](https://github.com/leobrod44/Smartess/issues/21)**
 - **Mitigated through: [Logging](https://github.com/leobrod44/Smartess/issues/27)**
@@ -7,7 +7,8 @@
 - **Mitigated through: [CI Pipelines](https://github.com/leobrod44/Smartess/issues/19)**
 
 **User Data, authentification when handling sensitive user data.**
-* In order to mitigate this, implementing stringent security mechanism to secure protection of user data while ensuring proper user authentication. 
+* In order to mitigate this, implementing stringent security mechanism to ensure protection of user data 
+* Ensuring proper user authentication in determining user access to critical data. 
 
 
 **Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
