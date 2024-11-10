@@ -34,7 +34,8 @@ The frontend app will be mostly static and not require server side rendering. We
 
 The deployment diagram is represented below. As we can see, we will have a separate container for frontend, backend and message broker. This allows each container to scale independently from another making it more optimal for deploying.
 
-![image](https://github.com/user-attachments/assets/6ca9d772-424a-4921-8650-650a6ed13e6c)
+![image](https://github.com/user-attachments/assets/e7d4b3df-5335-4d99-baf2-62f5dbc5b52f)
+
 
 ### 3. Release Plan
 
