@@ -190,5 +190,100 @@ To ensure readability, consistency, and maintainability in the web portion of ou
 
 <br />
 
-## Hub
-To Do
+# Hub
+To ensure readability, consistency, and maintainability in the Hub portion of our project (built with Go), we have adopted specific naming conventions. Below are the common guidelines we will follow:
+
+### 1. File Naming
+
+- **Packages**: Use short, meaningful, lowercase names with no underscores.
+  - Example:
+    - ```user```
+    - ```auth```
+    - ```config```
+
+- **Files**: Use lowercase with underscores when needed for readability.
+  - Example:
+    - ```user_service.go``` (for a user service file)
+    - ```auth_handler.go``` (for an authentication handler)
+
+### 2. Functions and Methods Naming
+
+- **Functions**: Use **camelCase** for functions, with the first letter capitalized if it’s an exported function.
+  - Example:
+    ```go
+    func GetUser() {
+        // logic here
+    }
+
+    func authenticateUser() {
+        // internal logic here
+    }
+    ```
+
+### 3. Functions and Methods Naming
+
+- **Variables**: Use **camelCase** for variable names, and be concise yet descriptive.
+  - Example:
+    ```go
+    var userName string
+    var maxRetries int
+    ```
+
+- **Constants**: Use **UPPERCASE** with underscores for global constants.
+  - Example:
+    ```go
+    const API_URL = "https://api.example.com"
+    const MAX_RETRIES = 5
+    ```
+
+### 4. Structs and Interface Naming
+
+- **Structs**: Use **PascalCase** for struct names and camelCase for struct fields.
+  - Example:
+    ```go
+    type User struct {
+        ID   int
+        Name string
+        Age  int
+    }
+    ```
+
+- **Interfaces**: Use **PascalCase** and descriptive names. Prefix with an I if the interface describes a behavior.
+  - Example:
+    ```go
+    type IRepository interface {
+        Save(user User) error
+        FindByID(id int) (User, error)
+    }
+    ```
+
+### 5. Package and Directory Structure
+
+- **Packages**: Organize packages by functionality (e.g., ```handlers```, ```services```, ```repositories```). Package names should be short, lowercase, and match the directory names.
+  - Example:
+    ```go
+    /user/
+      user_service.go
+      user_repository.go
+    ```
+
+### 6. Error Naming
+
+- **Errors**: Prefix error variables with ```Err``` and keep them descriptive.
+  - Example:
+    ```go
+    var ErrUserNotFound = errors.New("user not found")
+    var ErrUnauthorized = errors.New("unauthorized access")
+    ```
+
+### 7. JSON Tags
+
+- For structs that will be serialized to JSON, use **snake_case** in struct tags to follow JSON conventions.
+  - Example:
+    ```go
+    type User struct {
+        ID        int    `json:"id"`
+        FirstName string `json:"first_name"`
+        LastName  string `json:"last_name"`
+    }
+    ```
