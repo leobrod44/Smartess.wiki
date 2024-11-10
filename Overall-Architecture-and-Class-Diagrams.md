@@ -36,7 +36,8 @@ Consumers consists of:
 5. **Announcements Manager**: Different announcements for all types of website users
 
 #### 2.4 Database
-PostgreSQL database to store long-term data.
+PostgreSQL database to store long-term/persistent data.
+MongoDB to store unstructured data.
 
 <br/>
 
