@@ -19,16 +19,16 @@ Initially, RabbitMQ will be hosted locally for development. This is because of t
 
 The choice for online deployment is possible and we have taken this into consideration. We will be using Amazon MQ in AWS which supports RabbitMQ.
 
-#### C. Backend Server and RestAPI: On AWS
+#### C. Backend Server and RestAPI: On AWS & Vercel
 
 The backend consists of all codebase used to manage RabbitMQ and RestAPIs connecting database, frontend and backend together. For development, these will not be deployed until the first release for the stakeholders. This is associated with the cost of running the system on the server. We will contain the system in docker to ensure easy and streamlined setup.
 
 For the release of the product to the stakeholder, the deployment will be made in AWS for simplicity. The deployment will be easy as we will only have to set our environment from development to production.
 
 
-#### D. Frontend hosting
+#### D. Frontend hosting: On Vercel
 
-The frontend app will be mostly static and not require server side rendering. Therefore, AWS S3 is a good cost-effective option. In case if we require server side rendering, AWS ECS will be the solution to go with.
+The frontend app will be mostly static and not require server side rendering. We will be going with vercel for their streamlined process of hosting next.js app as they are the creator of next.js
 
 ### 2. Deployment diagram
 
