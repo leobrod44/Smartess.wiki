@@ -493,7 +493,7 @@ Notes
 * Project biggest risk suggestions (safety and security) 
 
 Action items: for release 1:
-* Review wiki pages and get em ready for submission
+* Review wiki pages and get them ready for submission
 * Add last part of read me -getting started guide
 * Fill out peer evaluation ( 1 for each team member )
 * Fill out slides
@@ -519,3 +519,40 @@ Action items: for release 1:
 * Finish read me -getting started guide
 * Finish demo slides
 * Finish testing and coding for the sprint
+
+## November 20 2024
+### Joint Meeting + Stakeholders
+
+Attendance: Antoine, ryan, lauren, layana , matt, Renaud, tuan, stakeholders
+
+Absent: Abdullah, Leo, Charles
+
+Note taker: Layana
+Notes
+* Discussed current progress with hub team and end goal
+* Add TAs to repo -waiting to get respond from Leo
+* QA with stakeholders: 
+
+Q: branding name and logo to change? 
+
+A: Keeping it based on stakeholder discussion
+
+Q:  SH involvement with the project and user stories sign off? 
+
+A: They still want to be involved, we can take decisions for pressing stuff but they are still willing to give feedback for Figmas etc. Qs related to how things work in terms of relationships we can take by ourselves moving forward
+
+Q: Changing website to only org users accessible?
+
+A: Yes we can definitely do that
+
+Q: For tickets and chat functionality, hub users would be able to submit tickets from mobile app and we would receive them ?
+
+A: Mock them in backend as if they were coming from another device, normally the goal would be that the tenants in the units would send tickets there
+
+Q: Chat- users on website chat with mobile app users?
+
+A: Yes that is the intended behavior 
+
+* Having a smart system running for final demo will be managed by stakeholders if needed
+* Asked stakeholders to provide a data template like a json for type of alerts etc for hub team to use in backend
+
