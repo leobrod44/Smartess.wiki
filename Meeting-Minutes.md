@@ -556,3 +556,14 @@ A: Yes that is the intended behavior
 * Having a smart system running for final demo will be managed by stakeholders if needed
 * Asked stakeholders to provide a data template like a json for type of alerts etc for hub team to use in backend
 
+### Backend Hub meeting
+
+Present: Antoine Renaud Ryan \
+Absent: Leo
+
+Note taker: Antoine
+
+Notes:
+* 1-2 system wide whole feature to finish for close to release 2
+* Start using more real HA events once stakeholders send them our way
+* Start working on hub-backend "server" microservices to make full system wide feature work current real light switch HA event
