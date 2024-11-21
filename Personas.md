@@ -5,7 +5,7 @@ The Smartess smart-home ecosystem contains 3 crucial devices that will be refere
 **The mobile app**: this is an app that allows users to control their smart home system (turn lights off/on, change heating). 
 This mobile app is the middleman between the hub and the user (most often the person living in the unit)
 
-**The web app**: This is what our team is in the process of developing. This website is meant to be used by the owners of units or management organizations to view an aggregation of important information about their units, as well as manage issues and announcements. 
+**The web app**: This is what our team is in the process of developing. This website is meant to be used by management organizations to view an aggregation of important information about the units they are renting out, as well as manage issues and announcements. 
 
 
 There are 3 main types of users that are involved with the entire Smartess ecosystem, each of them have their own sub-permission levels. The 3 main usr types are
@@ -18,19 +18,18 @@ There are 3 main types of users that are involved with the entire Smartess ecosy
 # 1) Hub Users
 Within the Hub user category, there are multiple sub- permission categories. These include:
 
-* **Owner**: The owner of a unit. This owner will have access to the web app in order to view crucial information about his/hers units. Each smart-home hub must have one owner .**Should a unit not be owned,** but a hub exists in it, **then an employee user would be considered the owner**, until an owner comes in and the ownership of the hub is then relinquished to the owning individual.
-The most likely use case for this role is the owner of a condo that is renting to someone else. Though, it is possible for an owner to live in his/hers own unit as well.
+* **Owner**:  Each smart-home hub must have one owner. **Should a unit not be owned,** but a hub exists in it, **then an employee user or organization user would be considered the owner**, until an owner comes in and the ownership of the hub is then relinquished to the owning individual. This relationship is to the HUB itself, not the unit. The hub owner does not necessarily own the unit, they are simply the person with the main access and rights to the hub. This right can be relinquished once the person moves out of the unit.  An example could be the main tenant living in the unit, they would be considered hub owner as they have the rights to who they would like to add/ remove to the hub users list. They do not use our website, but can use the mobile app to control their smartess system and manage who can use their system. **MOBILE APP USER**
 
-* **Hub Admin**: This role represent the admin of a hub system, meaning it is a mobile app user. This individual has elevated permissions in which it can manage access to the mobile app for others (i.e give others control over their smart home system), and see who is connected to their smarthome. **As of now, this user will NOT have access to the web app**. However, keep in mind that it should be possible for one user to be both owner and admin of a hub (and this is what it is going to be in most cases). A use case for the example above would the owner of a condo that lives in the condo which has a smartess system (not renting his unit out).
+* **Hub Admin**: This role represent the admin of a hub system, meaning it is a mobile app user. This individual has elevated permissions in which it can also manage access to the mobile app for others (i.e give others control over their smart home system similar to the owner), and see who is connected to their smarthome. **As of now, this user will NOT have access to the web app**. **MOBILE APP USER**
 
 
-* **Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.**As of now, basic user will NOT have access to the web app**. A use case for the example above would be a friend (basic user), staying in someone's home (admin user) for a week. The main resident of the home (admin user) can add the friend (basic user) to his system so the guest can turn off/on the lights, and the resident of the home (admin) can then remove the friend once their stay at his home is over. The friend has minimal access to the app
+* **Hub Basic users**: A basic user is someone who has access to the basic functionality of the mobile app. For example, a guest invited into the home that can access the smart home system to change the lights, but does not have admin privileges to add or delete other users.**As of now, basic user will NOT have access to the web app**. A use case for the example above would be a friend (basic user), staying in someone's home (admin user) for a week. The main resident of the home (admin user) can add the friend (basic user) to his system so the guest can turn off/on the lights, and the resident of the home (admin) can then remove the friend once their stay at his home is over. The friend has minimal access to the app. **MOBILE APP USER**
 
 
 # 2) Organization users 
 Within the **organization users**, there are **multiple sub-permission categories**. These include: 
 
-* **Owner/master**: The owner or master user in an organization (could be CTO or building manager, but there is only 1). This person should be able to see all buildings with our system, and the status of all hubs in these buildings. They will have an access based on the projects in their organizations
+* **Owner/master**: The owner or master user in an organization (could be CTO or building manager, but there is only 1). This person should be able to see all buildings with our system, and the status of all hubs in these buildings. They will have an access based on the projects in their organizations. **EDGE CASE: This person can also simply be an individual that owns a few units, and would like to manage those minimal units. In this edge case, the user is likely the hub owner for his units, as well as the master of his "organization"**
 
 * **Admin organization**: An admin, can create and delete basic users, as well as give them admin privileges. This person should see all buildings within the system, and the status of the buildings. They will have an access based on the projects in their organizations that have been assigned to them by the master.
 
