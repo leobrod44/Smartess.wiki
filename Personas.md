@@ -31,7 +31,7 @@ Within the **organization users**, there are **multiple sub-permission categorie
 
 * **Owner/master**: The owner or master user in an organization (could be CTO or building manager, but there is only 1). This person should be able to see all buildings with our system, and the status of all hubs in these buildings. They will have an access based on the projects in their organizations. **EDGE CASE: This person can also simply be an individual that owns a few units, and would like to manage those minimal units. In this edge case, the user is likely the hub owner for his units, as well as the master of his "organization"**
 
-* **Admin organization**: An admin, can create and delete basic users, as well as give them admin privileges. This person should see all buildings within the system, and the status of the buildings. They will have an access based on the projects in their organizations that have been assigned to them by the master.
+* **Admin organization**: An admin, can promote basic users to admin users or demote admin users to basic users. This person should see all buildings within the system, and the status of the buildings. They will have an access based on the projects in their organizations that have been assigned to them by the master.
 
 * **Basic organization**: Basic user can also view the buildings within the system- based on the projects assigned to them. They do not have any creating or deleting privileges.
 
