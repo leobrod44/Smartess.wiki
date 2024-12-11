@@ -567,3 +567,29 @@ Notes:
 * 1-2 system wide whole feature to finish for close to release 2
 * Start using more real HA events once stakeholders send them our way
 * Start working on hub-backend "server" microservices to make full system wide feature work current real light switch HA event
+
+
+## December 11 2024
+
+### Joint Meeting
+
+Present:  Layana, Lauren, Matthew, Renaud, Leo, Tuan
+
+Absent: Abdullah, Charles, Ryan, Antoine
+
+Note Taker: Layana and Lauren
+
+Notes: 
+* Went over feedback for release 1
+* Talked about improvement points such as splitting our container into two
+* Discussed next semester schedules and meeting time
+* Updates from Hub Team 
+   * New Hub and cameras Purchased independent from stakeholders which allows us easier access for coding and maintenance 
+   * New video feature
+* Website backend and front end follow up
+
+Action Items:
+ 
+* Fill when2meet for new meeting next semes
+* Send receipts to school for reimbursement 
+* Set up meetings with prof every 6 weeks
