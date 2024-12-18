@@ -619,3 +619,6 @@ Attending: Leo, Antoine, Ryan
 - README and docs
 - Further meetings with Hub team and eventually full team
 
+### Important todo project-wide
+- Explain Major Risk avoidance and this project pivot (i.e. the video streaming)
+- Stakeholder and business focus shifted; why is it very beneficial at this stage
