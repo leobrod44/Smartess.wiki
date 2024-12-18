@@ -593,3 +593,28 @@ Action Items:
 * Fill when2meet for new meeting next semes
 * Send receipts to school for reimbursement 
 * Set up meetings with prof every 6 weeks
+
+## December 17 2024 Hub Team - NEW VIDEO STREAMING ; NEW MAIN HUB TEAM ACTIVITY FOCUS DUE TO REARRANGEMENTS
+
+Attending: Leo, Antoine, Ryan
+
+**Note taker: Antoine Cantin**
+
+> NEW MAIN HUB FEATURE: VIDEO SURVEILLANCE / VIDEO STREAMING DATA
+
+### Main points and changes
+- Two main features in rabbitMQ / Hub now will be: General Alerts and Video Streaming
+- buy cheap/offbrand camera, handle locally like branded camera
+- RTSP with selected frames or C/VBR in rabbitMQ 
+- Knolwedge from COMP478 Image processing + COMP445 Networking  could be very relevant for streaming, networking protocols and video encoding
+- Video encoding mechanisms and protocols to be discussed
+- compression schemes, filtering in MQ, and frames/buffer encryption 
+
+### Todos video streaming  
+- Look for hardware funding from school (Camera and maybe RPI) 
+- Wikis
+- User stories
+- Research notes video streaming / motion ML / video classification & purpose / data collection / etc...
+- README and docs
+- Further meetings with Hub team and eventually full team
+
