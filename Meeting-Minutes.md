@@ -611,6 +611,7 @@ Attending: Leo, Antoine, Ryan
 - compression schemes, filtering in MQ, and frames/buffer encryption 
 
 ### Todos video streaming  
+- Agree on protocol to interfance / to intercept frames/packets of video streaming data from most off brand video cameras
 - Look for hardware funding from school (Camera and maybe RPI) 
 - Wikis
 - User stories
