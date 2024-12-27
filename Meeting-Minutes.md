@@ -665,6 +665,8 @@ Notes:
 
 - Matt to write the new video streaming US and make an issue on github
 
+- Abdullah to update the read me after new changes for containers
+
 - Ping Stakeholders for sign offs
 
 - Retro for sprint 6 
