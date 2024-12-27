@@ -622,3 +622,49 @@ Attending: Leo, Antoine, Ryan
 ### Important todo project-wide
 - Explain Major Risk avoidance and this project pivot (i.e. the video streaming)
 - Stakeholder and business focus shifted; why is it very beneficial at this stage
+
+## December 27 Weekly Meeting
+Attendance: Leo, Layana, Matt, Charles, Antoine, Ryan, Tuan, Abdullah, Renaud
+
+Absent: Lauren
+
+Note taker: Layana
+
+Notes:
+ 
+### Joint Meeting
+
+- Went over next semester meetings plan: Decided to split into two meetings one for hub and one for website, and have on joint meeting once or twice a month 
+  * Website Weekly Meeting: Tuesday 1:00 PM 
+  * Joint meeting: As needed Monday 1:00 PM
+  * Hub meeting TBD
+
+- Catch up with hub team and get their latest updates
+
+- Plan for stakeholder meetings moving forward
+
+- Sprint release notes due date and discussion : We plan to have the release notes made by 28th 11:00 PM, all work to be done before that time 
+
+- Reminded team to fill in retro for this sprint
+
+### Website meeting 
+
+ - Round table stand up
+
+ - Individual unit page backend moved to S7
+ 
+- Adding an org user to org US discussion and implementation plan
+
+- Styling inconsistencies that need to be voted on 
+
+### Action items: 
+
+- Prepare for release and review release notes ( 1 person from each team ) to make sure they are accurate
+
+- Decide on meeting times for Hub team ( potentially Tuesday 6.30 pm)
+
+- Matt to write the new video streaming US and make an issue on github
+
+- Ping Stakeholders for sign offs
+
+- Retro for sprint 6 
