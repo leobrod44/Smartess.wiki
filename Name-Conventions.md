@@ -201,7 +201,8 @@ To ensure readability, consistency, and maintainability in the Hub portion of ou
     - ```auth```
     - ```config```
 
-- **Files**: Use lowercase with underscores when needed for readability.
+- **Files**: **Use lowercase with ONLY underscores when needed for readability for longer/specific file names that need extra cohesion.**
+> NB: some underscore suffixes tend to be reserved in Golang for specific platforms/OS/envs e.g. "_test.go" for automated test suite, "_amd64" to build on only amd64 arch, etc...
   - Example:
     - ```user_service.go``` (for a user service file)
     - ```auth_handler.go``` (for an authentication handler)
