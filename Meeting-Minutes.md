@@ -670,3 +670,26 @@ Notes:
 - Ping Stakeholders for sign offs
 
 - Retro for sprint 6 
+
+## January 7 Hub Meeting
+Attendance: Leo, Antoine, Ryan, Renaud
+
+Absent: None
+
+Note taker: Ryan
+
+### Notes:
+
+- purchasing camera to use in hardware development
+
+- finishing alerts so frontend can have access
+
+- creating different types of alerts
+
+- different video streaming protocols and networking technicals for use with smart home cameras
+
+- assign tasks for alerts and hardware development
+
+### Action items: 
+
+- assign tasks for alerts and hardware development
