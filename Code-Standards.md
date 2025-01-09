@@ -20,6 +20,8 @@ For JavaScript and TypeScript code, we use ESLint to ensure code quality and con
 
 # 2. Formatter(s)
 
+For Go code, we use gofmt and goimports to format our code according to Go standards.  
+For JavaScript and TypeScript code, we use Prettier to format our code.
 
 # 3. **Git Hooks and Workflows** to enforce style/standards
 ![image](https://github.com/user-attachments/assets/274a9548-3a3e-4064-8cf6-500e1d68c2a1)
@@ -35,7 +37,11 @@ Runs go vet to examine the code for potential issues.
 
 # 4. Static Analysis tools
 
+[...]
+
 ## 4.5. Code (Security) Scanners
+
+We use staticcheck as part of golangci-lint for static analysis of Go code, which includes security checks. For JavaScript and TypeScript, we rely on ESLint plugins to identify potential security issues.
 
 # 5. Containers, Version Control, Dependency: General process
 
