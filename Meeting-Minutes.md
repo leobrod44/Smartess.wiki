@@ -693,3 +693,26 @@ Note taker: Ryan
 ### Action items: 
 
 - assign tasks for alerts and hardware development
+
+
+## January 14 Website meeting
+
+Attendees : Lauren, Matt, Layana, Charles, Tuan, Abdullah
+
+Absences : none
+
+Note taker : Lauren
+
+### Notes
+- Welcome back conversations and catchup. 
+- Discussion of the direction of the project and work timeline throughout the last third of capstone (after release 2). Will have a major focus on releases and bug bashes.
+- Discussion of meeting with professor Rigby on a 6 week basis as suggested by him.
+- Discussion of backend workload, as Matt will begin focusing his attention on the new video streaming feature
+- Discussion of Release 2 coming up
+- Discussion of extra features we would like to add to the project, as we believe we will have time to add those nice to haves in the future. IF YOU HAVE ANY SUGGESTIONS, LET US KNOW! write them in the backlog document!
+
+
+### Action items
+- Complete writing the detailed US that you were assigned to, including the task breakdowns. Make sure the task breakdowns are clear and create issues for them if necessary, so that i can split them up in the backlog
+- Work has already been assigned on the board as usual, that is the work to be completed for this sprint, but keep in mind we will also need time and manpower to put together the presentation and address any improvements we need to make from last release
+- BUG BASH! if you find any bugs- REPORT THEM, CREATE AND ISSUE FORR THEM. we are approaching our release to our stakeholder january 26 and the bug bash is important
