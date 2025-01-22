@@ -694,6 +694,19 @@ Note taker: Ryan
 
 - assign tasks for alerts and hardware development
 
+## January 12 Hub team - PR reviews
+
+Attendees : Antoine, Leo, Ryan, Renaud
+
+Absences : none
+
+Note taker : Antoine
+
+### Notes
+
+- Individually reviewing and commenting code and files section for important PRs due for the current iteration
+- Meeting to hotfix some main branch history conflicts due to certain PR merges
+- Setup and discussion of the new CI pipeline, conventions, linting, static analysis, etc... of Go Codebase
 
 ## January 14 Website meeting
 
