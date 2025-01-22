@@ -771,3 +771,27 @@ Absences : none
 - Test and finalize integration of rabbitmq exchanges on server side (Direct for video, Topic for IoT events / generalized alerts)
 - Finish generalized alerts on server side and website backend
 - Initiate work on mock video feature for testing and developement purposes; follow configs and protocols decision,etc...
+
+## January 21 Full team
+
+> TODO
+
+## January 21 Hub team - a couple of meetings
+
+Attendees : Antoine, Leo, Ryan
+
+Absences : Renaud
+
+**Note taker : Antoine**
+
+### Notes
+- New Hub RPI and new Tapo Camera hardware, set up in other hub team member household. Look into configs and installation
+- Discussed integration of video streaming feature in terms of design choices on the server-side; Likely configured soon to have a "ready" post-processing rabbitmq Queue that JS Website backend directly accesses through URI standard protocol.
+- Discussed and reviewed final todos for generalized iot alerts and mock camera+hub due for Release 2 upcoming sunday
+- Settled administrative tasks
+- Planned to Reorganize the User stories and task system for hub team's github issues and PRs
+
+### Action Items
+- Setup new hardware and test old vs new config; *Reference the research google docs for more technicals on video streaming & networking*
+- Prepare alerts with good design choice and integration for responsiveness on website side of things, with Release 2 in mind.
+- **Every hub team member will relabel and re-enumerate their issues and PRs etc... to make it cohesive and coherent with website team's and our stakeholder+project requirements**
