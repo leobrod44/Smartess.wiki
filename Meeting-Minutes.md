@@ -708,6 +708,25 @@ Note taker : Antoine
 - Meeting to hotfix some main branch history conflicts due to certain PR merges
 - Setup and discussion of the new CI pipeline, conventions, linting, static analysis, etc... of Go Codebase
 
+## January 14 Hub team
+
+Attendees : Antoine, Leo, Ryan, Renaud
+
+Absences : none
+
+Note taker : Antoine
+
+### Notes
+
+- Weekly hub backend meeting. New iteration, task assignments 
+- Each member shared progress and objectives. 
+- Reviewed some of our research documents for video feature and some hardware configs for rtsp camera stream
+- Planned priorities for Release 2
+
+### Action items
+- Complete generalized alerts on consumer side of Go rabbitMQ + On website backend: End to end iot event pipeline for release 2 !
+- Work on wikis and update architecture (diagrams, research, wikis) for new changes to the video feature.
+
 ## January 14 Website meeting
 
 Attendees : Lauren, Matt, Layana, Charles, Tuan, Abdullah
@@ -729,3 +748,4 @@ Note taker : Lauren
 - Complete writing the detailed US that you were assigned to, including the task breakdowns. Make sure the task breakdowns are clear and create issues for them if necessary, so that i can split them up in the backlog
 - Work has already been assigned on the board as usual, that is the work to be completed for this sprint, but keep in mind we will also need time and manpower to put together the presentation and address any improvements we need to make from last release
 - BUG BASH! if you find any bugs- REPORT THEM, CREATE AND ISSUE FORR THEM. we are approaching our release to our stakeholder january 26 and the bug bash is important
+
