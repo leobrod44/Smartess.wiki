@@ -747,5 +747,27 @@ Note taker : Lauren
 ### Action items
 - Complete writing the detailed US that you were assigned to, including the task breakdowns. Make sure the task breakdowns are clear and create issues for them if necessary, so that i can split them up in the backlog
 - Work has already been assigned on the board as usual, that is the work to be completed for this sprint, but keep in mind we will also need time and manpower to put together the presentation and address any improvements we need to make from last release
-- BUG BASH! if you find any bugs- REPORT THEM, CREATE AND ISSUE FORR THEM. we are approaching our release to our stakeholder january 26 and the bug bash is important
+- BUG BASH! if you find any bugs- REPORT THEM, CREATE AND ISSUE FOR THEM. we are approaching our release to our stakeholder january 26 and the bug bash is important
 
+## January 16 Hub team + Others; Several meetings
+
+Attendees : Antoine, Leo, Ryan, Renaud, (Matt)
+
+Absences : none
+
+**Note taker : Antoine**
+
+### Notes
+
+- Viewed and discussed new architecture diagrams for rabbitmq pipeline; updated for generalized alerts and new video feature
+- Discussed and debated new findings on various networking protocols related; Encoding and FFMPEG pre processing, and setup of RTC/RTMP stack
+- Looked into optimizations of end-to-end alerts consumer, that is almost finished being implemented
+- Hub team looked at each member's ongoing PRs and outstanding comments that needed immediate review for new hub and server features.
+- Later meeting finalized objectives on the integration of rabbitmq exchanges
+
+- Met with Matt to discuss his contribution to website-side of the video feature
+
+### Action Items  
+- Test and finalize integration of rabbitmq exchanges on server side (Direct for video, Topic for IoT events / generalized alerts)
+- Finish generalized alerts on server side and website backend
+- Initiate work on mock video feature for testing and developement purposes; follow configs and protocols decision,etc...
