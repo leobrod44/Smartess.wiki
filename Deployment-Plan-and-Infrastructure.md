@@ -41,11 +41,9 @@ The deployment diagram is represented below. As we can see, we will have a separ
 
 - **Release 1 (Nov 10th)**: By this release we have the database deployed on the cloud. We  have all of our containers setup and some user stories completed.
 
-- **Release 2 (Jan 26)**: We will be done with core elements of the project. We will likely have these deployed on cloud except our RabbitMQ (Message broker). The product will be released to the stakeholders during this date to collect feedback. Moving forward for next releases, the stakeholders feedback will be taken into consideration.
+- **Release 2 (Jan 26)**: We will be done with core elements of the project. We will likely have these deployed on cloud except our RabbitMQ (Message broker). The product will be released to the stakeholders and family and friends during this date to collect feedback. Moving forward for next releases, the feedback will be taken into consideration.
 
-- **Release 3 (February 16th)**: The product will be released to family and friends to try out. It will consist of hubs provided to us by stakeholders and they will test the efficiency. We will continue with the development of less prioritized features and fix any encountered bugs/errors for previous release(s).
-
-- **Release 4 (March 2nd)**: Alpha Release. The product will be ready to release for stakeholder’s trusted clients. We will communicate with the stakeholders to get continuous feedback. We will begin wrapping up the development of less prioritized features and finalizing any enhancements as a result of feedback. We will try to tackle as many bugs as possible in attempt to deliver a clean product to our stakeholder next release.
+- **Release 3 (March 2nd)**: Alpha Release. The product will be ready to release for stakeholder’s trusted clients. We will communicate with the stakeholders to get continuous feedback. We will begin wrapping up the development of less prioritized features and finalizing any enhancements as a result of feedback. We will try to tackle as many bugs as possible in attempt to deliver a clean product to our stakeholder next release.
 
 
-- **Release 6 (March 30th)**: Beta release+ Future Rollout. The general release will be published to stakeholders. A plan will be discussed with stakeholders on how they should go forward with the system and list potential remaining bugs if present.
+- **Release 4 (March 30th)**: Beta release+ Future Rollout. The general release will be published to stakeholders. A plan will be discussed with stakeholders on how they should go forward with the system and list potential remaining bugs if present.
