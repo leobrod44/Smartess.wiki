@@ -45,7 +45,7 @@ We use staticcheck as part of golangci-lint for static analysis of Go code, whic
 
 # 5. Containers, Version Control, Dependency: General process
 
-# 6. Code Refactoring & Review: General process (SOON)
+# 6. Code Refactoring & Review: General process
 
 # 7. Integrated AI Dev tools (Optional, but helps productivity)
    - Cursor: Fork of VScode
