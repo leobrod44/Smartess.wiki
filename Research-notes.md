@@ -35,8 +35,15 @@ https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/
 |----------------------------|--------------------------------------------|--------------------------------------------------------------------------------------|
 | **Message Delivery**       | One-time, point-to-point.                 | Replayable; multiple consumers can access past messages.                            |
 | **Throughput**             | Moderate.                                 | High throughput; suitable for large-scale video segments.                           |
-| **Latency**                | Low latency for transient messages.       | Slightly higher latency due to replayability.                                       |
-| **Use Case**               | Control commands, transient events.       | Video segment storage, replayable event logs.                                       |
+| **Latency**                | Low latency for transient messages.       | Slightly higher latency due to replayability, but lower for high volume                                       |
+| **Use Case**               | Control commands, transient events.       | Video segment storage, replayable event logs.
+|
+| **Persistence**            | Requires durable queues                   | Built-in, efficient persistence                             
+|
+| **Scalability**            | Scaling queues requires extra complexity  | Horizontal scaling with partitions               
+|
+| **Multiple Consumers**     | Competing consumers share the same queue  | Independent offsets for each consumer               
+
 
 ### Optimization Techniques
 
