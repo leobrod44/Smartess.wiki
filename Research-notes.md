@@ -5,7 +5,9 @@ This real time video streaming feature is rare in design as it is based around o
 
 ## Research documents Link
 https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/edit?usp=sharing
-
+## Related Epics (parent issues)
+- [HUB5 #386](https://github.com/leobrod44/Smartess/issues/386)
+- [HUB1 #292](https://github.com/leobrod44/Smartess/issues/292)
 ## Why was this new core feature introduced by hub team ?
 1. Pivot due to **risk analysis** and imbalance **user stories efforts/points** after **new requirements** were provided. 
 2. Demands for differentiation/expansion from stakeholders and possible startup incubators & shareholders
