@@ -1,6 +1,8 @@
 # Smart home real-time cameras
 Smart IP cameras connected to the hub, enabling various smart home video streaming features. \
 This real time video streaming feature is rare in design as it is based around our special RabbitMQ pipeline, hence the need for research, discussions, tests and planning.
+> This feature and related ideas were fully introduced and presented in **Release 2 presentation** document
+
 ## Research documents Link
 https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/edit?usp=sharing
 
@@ -12,7 +14,6 @@ https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/
 > For history and specific dates, please refer to **Meeting Minutes** Wiki
 
 ## Overview tables and concepts
-
 
 ### Key Technologies in Video Streaming Pipeline
 
