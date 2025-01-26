@@ -4,6 +4,13 @@ This real time video streaming feature is rare in design as it is based around o
 ## Research documents Link
 https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/edit?usp=sharing
 
+## Why was this new core feature introduced by hub team ?
+1. Pivot due to **risk analysis** and imbalance **user stories efforts/points** after **new requirements** were provided. 
+2. Demands for differentiation/expansion from stakeholders and possible startup incubators & shareholders
+3. **Longevity**, flexibility, scalability and **sub-features growth** of project
+4. Reasons like **targeted clientele**, funding, **available hardware**, reusability, and cost of deployment
+> For history and specific dates, please refer to **Meeting Minutes** Wiki
+
 ## Overview tables and concepts
 
 
