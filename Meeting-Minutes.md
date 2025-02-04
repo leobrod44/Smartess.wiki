@@ -795,3 +795,21 @@ Absences : Renaud
 - Setup new hardware and test old vs new config; *Reference the research google docs for more technicals on video streaming & networking*
 - Prepare alerts with good design choice and integration for responsiveness on website side of things, with Release 2 in mind.
 - **Every hub team member will relabel and re-enumerate their issues and PRs etc... to make it cohesive and coherent with website team's and our stakeholder+project requirements**
+
+## February 4 2025 Hub Team
+
+Attending: Leo, Antoine, Ryan, Renaud
+
+
+**Note taker : Renaud**
+
+### Notes
+- Hub issues creation for future tasks
+- RabbitMQ stream instead of queue for video streaming (https://www.rabbitmq.com/docs/streams)
+- Refactoring website alert consumer for golang - see ryan implementation of consumption on webpage
+
+### Action Items
+- RabbitMQ stream instead of queue for video streaming (https://www.rabbitmq.com/docs/streams)
+- Migrate consumers to golang
+- Communicate with website to display alerts
+
