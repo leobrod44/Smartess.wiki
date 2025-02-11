@@ -813,3 +813,40 @@ Attending: Leo, Antoine, Ryan, Renaud
 - Migrate consumers to golang
 - Communicate with website to display alerts
 
+
+
+
+## February 11 2025
+
+### Website Meeting
+
+Present:  Layana, Lauren, Matthew, Leo, Tuan
+
+Absent:  Charles
+
+Note Taker:  Lauren
+
+Notes: 
+* Discussed tasks for this iteration, what everyone is working on and their plans:
+* Matt will be working on video streaming and hopefully push a PR by End of Sprint. He will also be working with abdullah on the adding organization user (temporary token)
+* Lauren will continue with manage accounts (creating the registration page) and feedback
+* Layana is working on enhancements (Landing page) and will add the filter and search bar for alerts
+* Tuan will continue consumption page and create tasks for enhancements
+* Abdullah has completed close tickets, will be working on forgot password and manage accounts (aiding matt)
+
+* Discussed the  notification service and what exactly we want. will need to create some sort of notification bell at the top near the user navbar, which also has a hovering modal with recent notifs.
+
+Action Items:
+* Do the retros.
+ 
+* Please go on the F&F feedback issues and create ACTIONABLE tasks for the feedback on your pages. There should be new issues created that are more specific(1 task/fix per issue)
+
+**Title it  : Task- User Story- Short description.**
+
+Please include it in the smartess board in the bug/feedback section. Assign yourself and a deadline.
+
+Once you have created the necessary tasks for the F&F, you may CLOSE THE F&F ISSUE! 
+- if there is a feedback you do not want to implement- as you think its an issue of personal styling preference and isnt actually a bug or enhancement, bring it to the team and ask their opinion. We can decide altogether if its worth our time. 
+- If there are no tasks worth creating for that F&F issue, we can close the issue with a comment saying "Not fixing"
+
+
