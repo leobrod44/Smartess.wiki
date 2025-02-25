@@ -849,4 +849,35 @@ Once you have created the necessary tasks for the F&F, you may CLOSE THE F&F ISS
 - if there is a feedback you do not want to implement- as you think its an issue of personal styling preference and isnt actually a bug or enhancement, bring it to the team and ask their opinion. We can decide altogether if its worth our time. 
 - If there are no tasks worth creating for that F&F issue, we can close the issue with a comment saying "Not fixing"
 
+## February 24 2025; Meeting about new MQ Streams for website side
 
+Present:  Antoine, Matt
+
+**Note Taker: Antoine**
+
+### Notes
+- Presenting Antoine HUB5 T1-T2: New MQ Streams for fast replayable end-to-end video streaming
+- Adjustments, What is going well, What needs improvement, etc... for the new camera stream pipeline
+- Explanations and planning regarding docker, networking, architecture, integrating hub-camera-only to other parts of projects..
+### Action Items
+- Expand Antoine HUB5 T2 website js logic, test it, optimize... (Buffer control, async error handlers, web resources, web sockets retrials,etc..)
+- Assign tasks on both frontend and backend website sides of things in hub-camera-only before integrating with rest of all webpages / backends (Even though they are already using same docker services and dependencies)
+- Make issues and coordinate todos
+
+## February 24 2025; Hub meeting about new MQ Streams
+Present:  Antoine, Leo, Ryan, Abdullah
+
+Absent:  Renaud
+
+**Note Taker: Antoine**
+
+### Notes
+- Presenting Antoine HUB5 T1-T2: New MQ Streams for fast replayable end-to-end video streaming
+- Explanations and planning regarding docker, networking, architecture, integrating hub-camera-only to other parts of projects..
+- Discussed for different parts of pipeline, from hardware, to networking, to rabbitmq pipeline, to database, to website sockets,
+
+### Action Items
+- Assign tasks and make sure everyone up to date with HUB5 Video streaming end to end!
+- Make issues, sub-issues etc... adequately assignment to people with the right deadlines and priorities
+- Refer to Video streaming research docs and wiki again to integrate new parts of project etc...
+- Make sure everyone concerned up to date with networking, containers, rabbitmq and user stories/requirements of video streaming
