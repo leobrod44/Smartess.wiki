@@ -72,3 +72,15 @@ https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/
 | **Bad Network Conditions**           | ABR with FEC or lower bitrate GOP transitions; client-side SVC decoding.                            |
 | **Multiple Users, Multiple Cameras** | SVC streams to serve users with different devices/network conditions.                                |
 | **Multiple Users, Same Camera**      | RabbitMQ fanout exchanges for efficient stream distribution; STOMP for user management and signaling.|
+
+
+## Motion Detection
+
+* This sub feature is the most recent addition upon discussion with the stakeholders in sprint 10. With the video streaming feature making good progress, motion detection will be implemented in the form of alerts. The motion detection logic is to be implemented on the hub, and motion alerts will be sent to the client(web instances/Supabase) over RabbitMQ.
+
+* Stakeholders asked for a way to enable and disable motion detection. For example, detected motion will not generate an alert if the tenant is home, it will only generate an alert in "away mode" (temporary name). 
+
+
+* Research was conducted to determine the best way to implement this feature with our current project structure. 
+
+Research notes are in the [Research Document](https://docs.google.com/document/d/1zRQgcT4gpQFOTyjHJvwwUZjH11A9iRfbOsDnOX_-RIs/edit?tab=t.1mcy4ba2bhth) (same as linked at the top of the wiki).
