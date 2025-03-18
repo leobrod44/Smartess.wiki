@@ -881,3 +881,59 @@ Absent:  Renaud
 - Make issues, sub-issues etc... adequately assignment to people with the right deadlines and priorities
 - Refer to Video streaming research docs and wiki again to integrate new parts of project etc...
 - Make sure everyone concerned up to date with networking, containers, rabbitmq and user stories/requirements of video streaming
+
+## March 16 to 18 2025; Long meetings for final hub tasks/todos
+Present:  Antoine, Leo, Ryan, Renaud, Matt
+
+Absent:  None
+
+**Note Taker: Antoine**
+
+### Notes
+Assigned tasks, issues, discussed remaining issues between remaining releases and presentation \
+See specific tasks and assignments below
+
+### Action Items
+- 1
+Matt needs queue name in website-ready queue
+- 1.5
+Matt and Ryan Finish end to end alerts on real react page now (from console end to end TO the actual react webpage)
+
+- 2
+Leo
+Server container -> Server-Dev 
+Create Server-prod (For deployment of RabbitMQ server and MQ go codebase/pipeline src
+
+- 2.5
+Leo
+Find way to deloy grafana logging ? Too much with or no with 2 Cams ?
+
+- 3
+Leo Presention Stay home?
+
+- 3.5
+Antoine setup RPI to bring to school for demo
+
+- 4
+Ryan and Antoine Poster see channel 
+
+- 5
+Antoine do Basic good-for-looks crypto/token to help with Security and privacy ("Unrestricted websockets")
+
+- 6
+Leo Liability Config for hub... Opt in Opt out for video streaming (Privacy things)
+
+- 7
+Renaud make whole website work and @Antoine once with docker logs, etc.. so he can do 
+
+- 7.5
+Antoine Integrate video-streaming hub-camera-only docker configs into the video streaming
+
+- 8 
+Ryan finalize integrating consumer (link Antoine's HUB5 issue + ryan's if he has any) , finish websocket and merge consumer camera only PR 
+
+- 9
+Antoine and Leo: Install Antoine camera in Leo's home setup to have 2 real streams
+
+- 10
+Renaud Motion detection finish most basic feature
