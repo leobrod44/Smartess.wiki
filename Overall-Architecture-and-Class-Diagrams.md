@@ -1,8 +1,9 @@
 ## 1. Overarching Architecture:
 
-### Hub:
+### Hub and Server:
 
-![Smartess(2)](https://github.com/user-attachments/assets/c4a590b1-27d8-4ab1-89d7-110ec1608ea6)
+![diag](https://github.com/user-attachments/assets/dac6fc2b-6fe8-4436-a351-2941343f8506)
+
 
 - Our overarching architecture starts with the producers. Producers are entities that create messages. I.e. the hubs, the website, and the mobile app. Messages can be smart home device events, alerts, notifications, or announcements. Messages are sent to the message broker. 
 - The message broker contains queues for consumers to retrieve messages asynchronously, ensuring that they can process data at their own pace while allowing producers to continue sending messages without waiting for consumers to be ready. It contains an event broker that facilitates the routing of messages to their appropriate queues (exchange). The relationship between the exchange and the queue is called binding. It defines the rules based on routing keys and patterns.
