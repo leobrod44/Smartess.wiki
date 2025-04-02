@@ -937,3 +937,23 @@ Antoine and Leo: Install Antoine camera in Leo's home setup to have 2 real strea
 
 - 10
 Renaud Motion detection finish most basic feature
+
+## April 1st 2025; Hub team meeting(s) all day
+
+Present:  Antoine, Leo, Renaud, Ryan, Abdullah
+
+**Note Taker: Antoine**
+
+### Notes
+- Made presentation and established clips durations... demo aspects... what to show
+- Fixed several Github LFS issues due to large mp4 and other files uploaded... 
+- Fixed clone, DB, docker and other issues related to deployments...
+- Had to redo some PRs when LFS issues were fixed for proper git x github history and main branch
+- had to make repo public to recuperate wikis
+
+### Action Items
+- Record demo videos for EV presentation on April 3rd
+- Prep alerts IoT devices as well as pages for demo
+- Prep video/surveillance pages and devices for demo
+- Finish integrate web x db x hub for deployment of full app on vercel
+- Antoine find dog or in motion entity to record for Video streaming demo with tapo c200 Ant RTSP
