@@ -20,5 +20,6 @@
 * The initial scope for each feature will be smaller and increase as knowledge is gained on requirements and features delivery.
 
 - **Mitigated through: [Continuous stakeholder / team communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
+**Mitigated through: [Continuous Testing Front-End and Back-end Testing]**
 
 
