@@ -23,11 +23,11 @@
 
 - **Mitigated through: [Continuous Testing Front-End and Back-end Testing with a goal of 50% coverage - Overall 90% achieved]**
 
-- **Front-end Testing**
+- **Front-end Testing Results**
 
 <img width="544" alt="Screenshot 2025-04-10 at 5 00 46 PM" src="https://github.com/user-attachments/assets/f7921146-fe68-46b8-84a3-52f32757743a" />
 
-- **Back-end Testing**
+**Back-end Testing Results**
 
 <img width="467" alt="Screenshot 2025-04-10 at 5 03 25 PM" src="https://github.com/user-attachments/assets/e057748b-2d10-4b12-b0a9-ada93b6619b3" />
 
