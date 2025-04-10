@@ -13,7 +13,7 @@
 * In order to mitigate this, ensuring proper user authentication in determining user access to critical data. 
 
 - **Mitigated through: [User Authentification](https://github.com/leobrod44/Smartess/issues/96)**
-- **Mitigated through: .envr file in which data is not directly embedded on codebase (version control)**
+- **Mitigated through: local .envr file in which data is not directly embedded on codebase (version control)**
 
 **Requirements misinterpretation with stakeholders leading to the development of features that don't agree with requirements.**
 * In order to mitigate this, regularly engaging with stakeholders in requirements gathering,  validation, sprint planning and refinements.
