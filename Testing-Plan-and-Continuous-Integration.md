@@ -1,7 +1,7 @@
 # Testing Plan
 
 ## Frontend Testing
-After discussing with our stakeholders, they have concluded that Frontend testing is not a priority for this project. Instead, we will manually test the UI for bugs and responsiveness without writing actual tests. We may, if we feel the need, write Jest tests to accompany our components- but it is not a requirement for our stakeholders and they would rather we focus our attention elsewhere in the project
+After discussing with our stakeholders, they have concluded that Frontend testing is not a priority for this project. Instead, we will manually test the UI for bugs and responsiveness without writing actual tests. We may, if we feel the need, write Jest tests to accompany our components- but it is not a requirement for our stakeholders and they would rather we focus our attention elsewhere in the project. The tests are represented as acceptance tests for each task and user story.
 
 ## Backend Testing
 
