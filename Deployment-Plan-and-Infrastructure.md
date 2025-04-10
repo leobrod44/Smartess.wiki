@@ -46,4 +46,4 @@ The deployment diagram is represented below. As we can see, we will have a separ
 - **Release 3 (March 2nd)**: Alpha Release. The product will be ready to release for stakeholder’s trusted clients. We will communicate with the stakeholders to get continuous feedback. We will begin wrapping up the development of less prioritized features and finalizing any enhancements as a result of feedback. We will try to tackle as many bugs as possible in attempt to deliver a clean product to our stakeholder next release.
 
 
-- **Release 4 (March 30th)**: Beta release+ Future Rollout. The general release will be published to stakeholders. A plan will be discussed with stakeholders on how they should go forward with the system and list potential remaining bugs if present.
+- **Release 4 (March 30th)**: Beta release+ Future Rollout. The general release will be published to stakeholders, friends and familly for general testing purposes and feedback. Upon receiving this feedback, a plan will be discussed with stakeholders on how they should go forward with the system and list potential remaining bugs if present.
