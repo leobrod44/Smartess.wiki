@@ -3,6 +3,13 @@
 ## Frontend Testing
 After discussing with our stakeholders, they have concluded that Frontend testing is not a priority for this project. Instead, we will manually test the UI for bugs and responsiveness without writing actual tests. We may, if we feel the need, write Jest tests to accompany our components- but it is not a requirement for our stakeholders and they would rather we focus our attention elsewhere in the project
 
+## Backend Testing
+
+Every controllers in the backend are thoroughly tested to ensure reliability and functionality. The tests are automated as well as manual. For automated tests Our code coverage aim is 50% across the entire codebase, focusing on critical paths and business logic. For release 3, we successfully wrote over 410 unit tests using Jest, covering almost 90% of the codebase. This exceeds our initial coverage target by a significant margin.
+
+![image](https://github.com/user-attachments/assets/51c41178-58bd-4343-8466-9ad23cada887)
+
+
 <br/>
 
 # Continuous Integration
