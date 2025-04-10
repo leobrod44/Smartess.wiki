@@ -22,4 +22,6 @@
 - **Mitigated through: [Continuous stakeholder / team communication and feature planning](https://github.com/leobrod44/Smartess/wiki/Meeting-Minutes)**
 - **Mitigated through: [Continuous Testing Front-End and Back-end Testing]**
 
+<img width="544" alt="Screenshot 2025-04-10 at 5 00 46 PM" src="https://github.com/user-attachments/assets/f7921146-fe68-46b8-84a3-52f32757743a" />
+
 
