@@ -8,7 +8,7 @@ After discussing with our stakeholders, they have concluded that Frontend testin
 Every controllers in the backend are thoroughly tested to ensure reliability and functionality. The tests are automated as well as manual. For automated tests Our code coverage aim is 50% across the entire codebase, focusing on critical paths and business logic. For release 3, we successfully wrote over 410 unit tests using Jest, covering almost 90% of the codebase. This exceeds our initial coverage target by a significant margin.
 
 ![image](https://github.com/user-attachments/assets/51c41178-58bd-4343-8466-9ad23cada887)
-
+![image](https://github.com/user-attachments/assets/e6ba58f3-5537-4a21-9a7a-9c2ddf7aacc5)
 
 <br/>
 
